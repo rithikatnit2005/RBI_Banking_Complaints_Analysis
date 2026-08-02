@@ -1,0 +1,873 @@
+Year,Bank Type,Bank Group,Bank Name,Total Complaints,Deposit,Remittance,Cards,Loans,Charges,Pension,Commitments,RBI Instructions,Notes & Coins,Others,Fair Practices,Out of Subject
+2007-08,Scheduled Commercial Banks,Scheduled Commercial Banks,Scheduled Commercial Banks,45772,5500,5077,10107,5042,3700,1573,6222,3044,133,4643,,
+2007-08,Public Sector Banks,Public Sector Banks,Public Sector Banks,25694,2866,3432,3936,3348,1659,1519,3521,1902,91,3028,,
+2007-08,Public Sector Banks,Nationalised Banks,Nationalised Banks,12163,1685,1713,697,1929,815,599,1805,979,47,1676,,
+2007-08,Public Sector Banks,Nationalised Banks,Allahabad Bank,506,57,75,10,91,24,30,85,75,0,48,,
+2007-08,Public Sector Banks,Nationalised Banks,Andhra Bank,397,28,56,80,24,30,22,37,38,1,79,,
+2007-08,Public Sector Banks,Nationalised Banks,Bank of Baroda,1070,117,177,98,137,103,28,199,85,8,105,,
+2007-08,Public Sector Banks,Nationalised Banks,Bank of India,930,138,130,65,152,68,37,133,74,1,110,,
+2007-08,Public Sector Banks,Nationalised Banks,Bank of Maharashtra,309,62,48,9,36,20,23,65,20,0,21,,
+2007-08,Public Sector Banks,Nationalised Banks,Canara Bank,1102,190,139,90,191,53,42,138,82,2,158,,
+2007-08,Public Sector Banks,Nationalised Banks,Central Bank of India,1013,125,157,24,208,22,73,140,91,7,136,,
+2007-08,Public Sector Banks,Nationalised Banks,Corporation Bank,205,41,30,14,25,15,2,33,14,0,26,,
+2007-08,Public Sector Banks,Nationalised Banks,Dena Bank,292,36,34,12,29,23,23,45,25,0,59,,
+2007-08,Public Sector Banks,Nationalised Banks,Indian Bank,479,68,36,28,119,27,17,79,13,1,85,,
+2007-08,Public Sector Banks,Nationalised Banks,Indian Overseas Bank,435,66,39,17,107,27,19,79,22,3,55,,
+2007-08,Public Sector Banks,Nationalised Banks,Oriental Bank of Commerce,425,83,53,16,55,47,6,56,28,2,73,,
+2007-08,Public Sector Banks,Nationalised Banks,Punjab National Bank,2006,261,330,104,288,129,179,205,142,9,323,,
+2007-08,Public Sector Banks,Nationalised Banks,Punjab and Sind Bank,224,41,33,3,31,4,14,34,22,1,36,,
+2007-08,Public Sector Banks,Nationalised Banks,Syndicate Bank,550,87,58,30,115,32,26,61,47,2,84,,
+2007-08,Public Sector Banks,Nationalised Banks,UCO Bank,543,70,90,16,99,17,14,92,55,5,83,,
+2007-08,Public Sector Banks,Nationalised Banks,Union Bank of India,778,82,105,31,137,81,27,137,78,4,82,,
+2007-08,Public Sector Banks,Nationalised Banks,United Bank of India,195,36,27,11,19,25,9,35,12,1,17,,
+2007-08,Public Sector Banks,Nationalised Banks,Vijaya Bank,195,25,29,11,34,12,6,27,15,0,36,,
+2007-08,Public Sector Banks,Nationalised Banks,IDBI Bank,509,72,67,28,32,56,2,125,41,0,60,,
+2007-08,Public Sector Banks,State Bank Group,State Bank Group,13531,1181,1719,3239,1419,844,920,1716,923,44,1352,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of India,10867,968,1362,3047,982,546,757,1187,757,34,1113,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of Bikaner and Jaipur,949,28,157,55,73,148,71,342,4,5,47,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of Hyderabad,275,18,41,59,32,15,13,39,17,1,40,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of Indore,396,15,43,21,52,48,22,59,107,2,15,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of Mysore,178,25,27,13,28,9,8,22,23,0,22,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of Patiala,298,44,38,29,47,34,27,30,8,1,31,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of Saurashtra,155,16,18,7,23,25,7,26,7,1,23,,
+2007-08,Public Sector Banks,State Bank Group,State Bank of Travancore,413,67,33,8,182,19,15,11,0,0,61,,
+2007-08,Private Sector Banks,Private Sector Banks,Private Sector Banks,13950,2113,1330,3084,1290,1618,45,2145,801,30,1234,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Old Private Sector Banks,929,140,97,49,131,111,3,193,37,5,140,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Bank of Rajasthan Ltd.,195,15,19,4,14,31,2,90,4,3,11,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Bharat Overseas Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Catholic Syrian Bank Ltd.,43,10,3,1,12,4,0,3,0,0,10,,
+2007-08,Private Sector Banks,Old Private Sector Banks,City Union Bank Ltd.,30,4,4,1,3,3,0,8,1,0,6,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Dhanalakshmi Bank Ltd.,30,5,3,0,7,3,0,4,0,0,6,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Federal Bank Ltd.,124,23,16,5,37,7,0,12,0,0,15,,
+2007-08,Private Sector Banks,Old Private Sector Banks,ING Vysya Bank Ltd.,197,31,16,25,19,31,0,26,15,1,25,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Jammu and Kashmir Bank Ltd.,25,4,4,3,4,1,0,2,0,0,6,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Karnataka Bank Ltd.,42,5,7,3,5,1,0,5,3,1,12,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Karur Vysya Bank Ltd.,56,5,3,5,7,6,0,13,5,0,12,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Laxmi Vilas Bank Ltd.,34,11,4,1,4,0,0,6,0,0,8,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Lord Krishna Bank Ltd.,2,1,1,0,0,0,0,0,0,0,0,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Nainital Bank Ltd.,11,0,3,0,0,1,0,0,5,0,2,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Ratnakar Bank Ltd.,5,0,0,0,0,0,0,5,0,0,0,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Sangli Bank Ltd.,4,1,0,0,0,0,0,1,0,0,2,,
+2007-08,Private Sector Banks,Old Private Sector Banks,SBI Commercial International Bank Ltd.,1,0,0,0,0,1,0,0,0,0,0,,
+2007-08,Private Sector Banks,Old Private Sector Banks,South Indian Bank Ltd.,85,18,8,1,14,16,1,11,3,0,12,,
+2007-08,Private Sector Banks,Old Private Sector Banks,Tamilnad Mercantile Bank Ltd.,45,7,6,0,5,6,0,7,1,0,13,,
+2007-08,Private Sector Banks,New Private Sector Banks,New Private Sector Banks,13021,1973,1233,3035,1159,1507,42,1952,764,25,1094,,
+2007-08,Private Sector Banks,New Private Sector Banks,Axis Bank,1043,155,126,210,56,200,6,152,44,3,74,,
+2007-08,Private Sector Banks,New Private Sector Banks,Centurian Bank of Punjab Ltd.,473,91,40,49,66,76,5,74,24,2,33,,
+2007-08,Private Sector Banks,New Private Sector Banks,Development Credit Bank Ltd.,61,7,7,0,5,9,0,18,4,0,5,,
+2007-08,Private Sector Banks,New Private Sector Banks,HDFC Bank Ltd.,3480,508,286,963,286,362,6,468,224,1,339,,
+2007-08,Private Sector Banks,New Private Sector Banks,ICICI Bank Ltd.,7576,1122,733,1795,701,820,20,1165,443,19,602,,
+2007-08,Private Sector Banks,New Private Sector Banks,Indus Ind Bank Ltd.,109,15,12,3,8,14,2,22,12,0,18,,
+2007-08,Private Sector Banks,New Private Sector Banks,Kotak Mahindra Bank Ltd.,261,72,26,12,37,23,1,52,12,0,21,,
+2007-08,Private Sector Banks,New Private Sector Banks,Yes Bank Ltd.,18,3,3,3,0,3,2,1,1,0,2,,
+2007-08,Foreign Banks,Foreign Banks,Foreign Banks,6128,521,315,3087,404,423,9,556,341,12,381,,
+2007-08,Foreign Banks,Foreign Banks,ABN Amro Bank Ltd,1162,75,40,612,86,93,0,130,67,2,44,,
+2007-08,Foreign Banks,Foreign Banks,Abu Dhabi Commercial Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,American Express Bank Ltd.,63,7,3,38,2,6,1,2,0,0,4,,
+2007-08,Foreign Banks,Foreign Banks,Antwerp Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Arab Bangladesh Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Bank of America NA,3,1,1,0,1,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Bank of International Indonesia,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Bank of Bahrain & Kuwait B.S.C.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Bank of Ceylon,1,0,0,0,0,0,0,1,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Bank of Nova Scotia,1,0,0,0,0,1,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Bank of Tokyo-Mitsubishi UFJ Ltd.,1,0,0,0,0,0,0,0,0,0,1,,
+2007-08,Foreign Banks,Foreign Banks,Barclays Bank PLC,252,23,17,106,26,18,1,36,6,1,15,,
+2007-08,Foreign Banks,Foreign Banks,BNP Paribas,3,0,0,2,1,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Calyon Bank,3,0,0,3,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Chinatrust Commercial Bank,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Citibank N.A.,1901,173,126,943,131,108,1,166,79,2,152,,
+2007-08,Foreign Banks,Foreign Banks,Development Bank of Singapore Ltd.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Deutsche Bank AG,134,11,7,49,10,15,0,19,17,0,5,,
+2007-08,Foreign Banks,Foreign Banks,HSBC Ltd.,1291,100,44,722,52,104,1,95,95,5,59,,
+2007-08,Foreign Banks,Foreign Banks,J P Morgan Chase Bank,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Krung Thai Bank Public Co. Ltd.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Mashreqbank PSC,1,0,0,0,0,1,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Mauritious Bank,1,1,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Mizuhho Corporate Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Oman International Bank S.A.O.G.,1,0,0,0,0,0,0,1,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Shinhan Bank,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Societe Generale,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Sonali Bank,0,0,0,0,0,0,0,0,0,0,0,,
+2007-08,Foreign Banks,Foreign Banks,Standard Chartered Bank Ltd.,1310,130,77,612,95,77,5,106,77,2,101,,
+2007-08,Co-operative Banks,Scheduled Primary Coop banks,Scheduled Primary Coop banks,183,29,7,0,3,13,1,88,15,4,22,,
+2007-08,Regional Rural Banks,RRBs,RRBs,630,31,106,10,205,21,2,64,60,3,120,,
+2008-09,Scheduled Commercial Banks,Scheduled Commercial Banks,Scheduled Commercial Banks,66823,6550,5210,17603,7863,4740,2907,11446,,110,7440,2954,
+2008-09,Public Sector Banks,Public Sector Banks,Public Sector Banks,33141,3353,3523,5916,4201,1898,2862,6560,,64,3354,1410,
+2008-09,Public Sector Banks,Nationalised Banks,Nationalised Banks,14974,1941,1722,1220,2536,898,842,3434,,34,1567,780,
+2008-09,Public Sector Banks,Nationalised Banks,Allahabad Bank,838,105,99,25,143,30,33,229,,4,111,59,
+2008-09,Public Sector Banks,Nationalised Banks,Andhra Bank,619,62,67,141,51,10,48,181,,0,52,7,
+2008-09,Public Sector Banks,Nationalised Banks,Bank of Baroda,1450,157,171,164,267,140,45,303,,3,118,82,
+2008-09,Public Sector Banks,Nationalised Banks,Bank of India,1018,141,118,106,186,43,63,219,,0,101,41,
+2008-09,Public Sector Banks,Nationalised Banks,Bank of Maharashtra,308,50,48,14,30,21,27,63,,1,30,24,
+2008-09,Public Sector Banks,Nationalised Banks,Canara Bank,1443,215,163,145,193,50,101,319,,2,142,113,
+2008-09,Public Sector Banks,Nationalised Banks,Central Bank of India,1163,124,157,30,235,59,80,281,,1,158,38,
+2008-09,Public Sector Banks,Nationalised Banks,Corporation Bank,277,55,42,23,45,15,4,54,,1,30,8,
+2008-09,Public Sector Banks,Nationalised Banks,Dena Bank,334,23,46,17,39,38,50,47,,2,55,17,
+2008-09,Public Sector Banks,Nationalised Banks,Indian Bank,558,64,28,24,162,26,30,179,,1,26,18,
+2008-09,Public Sector Banks,Nationalised Banks,Indian Overseas Bank,549,50,41,32,136,20,29,191,,2,35,13,
+2008-09,Public Sector Banks,Nationalised Banks,Oriental Bank of Commerce,497,136,64,24,78,42,10,84,,1,39,19,
+2008-09,Public Sector Banks,Nationalised Banks,Punjab National Bank,2210,305,282,188,369,146,181,420,,6,233,80,
+2008-09,Public Sector Banks,Nationalised Banks,Punjab and Sind Bank,186,33,22,0,21,8,10,46,,1,26,11,
+2008-09,Public Sector Banks,Nationalised Banks,Syndicate Bank,782,100,59,60,140,44,31,196,,0,108,44,
+2008-09,Public Sector Banks,Nationalised Banks,UCO Bank,605,58,88,28,103,35,31,139,,1,66,56,
+2008-09,Public Sector Banks,Nationalised Banks,Union Bank of India,1110,106,116,140,203,73,48,255,,4,107,58,
+2008-09,Public Sector Banks,Nationalised Banks,United Bank of India,245,50,30,5,19,7,12,56,,0,15,51,
+2008-09,Public Sector Banks,Nationalised Banks,Vijaya Bank,232,23,24,16,55,12,5,51,,1,35,10,
+2008-09,Public Sector Banks,Nationalised Banks,IDBI Bank,550,84,57,38,53,79,4,121,,3,80,31,
+2008-09,Public Sector Banks,State Bank Group,State Bank Group,18167,1412,1801,4696,1665,1000,2020,3126,,30,1787,630,
+2008-09,Public Sector Banks,State Bank Group,State Bank of India,15306,1195,1454,4295,1191,697,1785,2631,,27,1453,578,
+2008-09,Public Sector Banks,State Bank Group,State Bank of Bikaner and Jaipur,979,43,130,159,213,143,99,78,,3,106,5,
+2008-09,Public Sector Banks,State Bank Group,State Bank of Hyderabad,355,18,49,82,29,25,23,93,,0,33,3,
+2008-09,Public Sector Banks,State Bank Group,State Bank of Indore,360,26,56,36,32,28,26,105,,0,34,17,
+2008-09,Public Sector Banks,State Bank Group,State Bank of Mysore,222,16,43,29,11,7,21,43,,0,50,2,
+2008-09,Public Sector Banks,State Bank Group,State Bank of Patiala,321,77,31,37,42,17,29,58,,0,24,6,
+2008-09,Public Sector Banks,State Bank Group,State Bank of Saurashtra,46,1,1,8,14,12,2,4,,0,2,2,
+2008-09,Public Sector Banks,State Bank Group,State Bank of Travancore,578,36,37,50,133,71,35,114,,0,85,17,
+2008-09,Private Sector Banks,Private Sector Banks,Private Sector Banks,21982,2470,1386,5950,2666,2080,33,3736,,35,2610,1016,
+2008-09,Private Sector Banks,Old Private Sector Banks,Old Private Sector Banks,1177,126,94,73,204,132,6,326,,4,154,58,
+2008-09,Private Sector Banks,Old Private Sector Banks,Bank of Rajasthan Ltd.,163,14,27,18,17,45,4,21,,3,10,4,
+2008-09,Private Sector Banks,Old Private Sector Banks,Bharat Overseas Bank Ltd.,0,0,0,0,0,0,0,0,,0,0,0,
+2008-09,Private Sector Banks,Old Private Sector Banks,Catholic Syrian Bank Ltd.,57,3,4,0,12,4,0,27,,0,5,2,
+2008-09,Private Sector Banks,Old Private Sector Banks,City Union Bank Ltd.,30,1,1,2,8,2,0,14,,0,2,0,
+2008-09,Private Sector Banks,Old Private Sector Banks,Dhanalakshmi Bank Ltd.,31,1,3,1,7,3,0,7,,0,7,2,
+2008-09,Private Sector Banks,Old Private Sector Banks,Federal Bank Ltd.,209,13,10,5,54,27,0,69,,1,25,17,
+2008-09,Private Sector Banks,Old Private Sector Banks,ING Vysya Bank Ltd.,274,27,17,29,31,22,0,77,,0,59,12,
+2008-09,Private Sector Banks,Old Private Sector Banks,Jammu and Kashmir Bank Ltd.,43,14,7,0,10,1,0,9,,0,2,0,
+2008-09,Private Sector Banks,Old Private Sector Banks,Karnataka Bank Ltd.,38,6,4,0,2,3,0,6,,0,6,11,
+2008-09,Private Sector Banks,Old Private Sector Banks,Karur Vysya Bank Ltd.,80,9,5,6,13,4,2,31,,0,0,2,
+2008-09,Private Sector Banks,Old Private Sector Banks,Laxmi Vilas Bank Ltd.,46,2,1,3,18,1,0,18,,0,2,1,
+2008-09,Private Sector Banks,Old Private Sector Banks,Lord Krishna Bank Ltd.,3,0,2,0,0,0,0,0,,0,1,0,
+2008-09,Private Sector Banks,Old Private Sector Banks,Nainital Bank Ltd.,19,2,5,0,4,2,0,1,,0,3,2,
+2008-09,Private Sector Banks,Old Private Sector Banks,Ratnakar Bank Ltd.,3,0,0,0,1,0,0,0,,0,2,0,
+2008-09,Private Sector Banks,Old Private Sector Banks,Sangli Bank Ltd.,0,0,0,0,0,0,0,0,,0,0,0,
+2008-09,Private Sector Banks,Old Private Sector Banks,SBI Commercial and International Bank Ltd.,1,0,0,0,0,1,0,0,,0,0,0,
+2008-09,Private Sector Banks,Old Private Sector Banks,South Indian Bank Ltd.,126,29,7,7,22,14,0,31,,0,12,4,
+2008-09,Private Sector Banks,Old Private Sector Banks,Tamilnad Mercantile Bank Ltd.,54,5,1,2,19,4,0,15,,0,9,1,
+2008-09,Private Sector Banks,New Private Sector Banks,New Private Sector Banks,20805,2344,1292,5877,2462,1948,27,3410,,31,2456,958,
+2008-09,Private Sector Banks,New Private Sector Banks,Axis Bank,1733,200,137,329,386,400,3,260,,2,224,88,
+2008-09,Private Sector Banks,New Private Sector Banks,Centurian Bank of Punjab Ltd.,31,8,1,4,6,3,0,5,,0,3,1,
+2008-09,Private Sector Banks,New Private Sector Banks,Development Credit Bank Ltd.,93,5,9,5,20,10,0,15,,0,23,8,
+2008-09,Private Sector Banks,New Private Sector Banks,HDFC Bank Ltd.,6584,820,356,1869,640,558,10,1039,,14,799,393,
+2008-09,Private Sector Banks,New Private Sector Banks,ICICI Bank Ltd.,11453,1183,725,3560,3848,864,13,1914,,15,1273,403,
+2008-09,Private Sector Banks,New Private Sector Banks,Indus Ind Bank Ltd.,281,56,29,6,19,59,0,72,,0,29,11,
+2008-09,Private Sector Banks,New Private Sector Banks,Kotak Mahindra Bank Ltd.,602,69,32,101,98,49,1,99,,0,99,54,
+2008-09,Private Sector Banks,New Private Sector Banks,Yes Bank Ltd.,28,3,3,3,2,5,0,6,,0,6,0,
+2008-09,Foreign Banks,Foreign Banks,Foreign Banks,11700,727,301,5737,996,762,12,1150,,11,1476,528,
+2008-09,Foreign Banks,Foreign Banks,ABN Amro Bank Ltd,1844,111,32,942,152,93,3,199,,2,254,56,
+2008-09,Foreign Banks,Foreign Banks,Abu Dhabi Commercial Bank Ltd.,5,0,0,1,0,0,0,0,,0,0,4,
+2008-09,Foreign Banks,Foreign Banks,American Express Bank Ltd.,98,6,3,60,4,4,0,9,,0,10,2,
+2008-09,Foreign Banks,Foreign Banks,Antwerp Bank Ltd.,0,0,0,0,0,0,0,0,,0,0,0,
+2008-09,Foreign Banks,Foreign Banks,Arab Bangladesh Bank Ltd.,1,0,0,0,0,0,0,0,,0,1,0,
+2008-09,Foreign Banks,Foreign Banks,Bank of America NA,3,0,0,1,0,0,0,0,,0,2,0,
+2008-09,Foreign Banks,Foreign Banks,Bank of International Indonesia,0,0,0,0,0,0,0,0,,0,0,0,
+2008-09,Foreign Banks,Foreign Banks,Bank of Bahrain & Kuwait B.S.C.,0,0,0,0,0,0,0,0,,0,0,0,
+2008-09,Foreign Banks,Foreign Banks,Bank of Ceylon,0,0,0,0,0,0,0,0,,0,0,0,
+2008-09,Foreign Banks,Foreign Banks,Bank of Nova Scotia,1,0,0,1,0,0,0,0,,0,0,0,
+2008-09,Foreign Banks,Foreign Banks,Bank of Tokyo-Mitsubishi UFJ Ltd.,0,0,0,0,0,0,0,0,,0,0,0,
+2008-09,Foreign Banks,Foreign Banks,Barclays Bank PLC,1925,46,63,1065,156,167,2,153,,2,232,39,
+2008-09,Foreign Banks,Foreign Banks,BNP Paribas,7,3,0,0,3,0,0,0,,0,1,0,
+2008-09,Foreign Banks,Foreign Banks,Calyon Bank,2,0,0,0,0,0,0,2,,0,0,0,
+2008-09,Foreign Banks,Foreign Banks,Chinatrust Commercial Bank,0,0,0,0,0,0,0,0,,0,0,0,
+2009-10,Scheduled Commercial Banks,Scheduled Commercial Banks,Scheduled Commercial Banks,75927,3565,5499,18533,6156,4677,4709,10910,,153,18228,,1943
+2009-10,Public Sector Banks,Public Sector Banks,Public Sector Banks,41924,1946,3358,9550,4109,1939,4577,6407,,92,7838,,1451
+2009-10,Public Sector Banks,Nationalised Banks,Nationalised Banks,19092,988,1639,3250,2322,1027,1294,3582,,48,3747,,844
+2009-10,Public Sector Banks,Nationalised Banks,Allahabad Bank,797,41,95,63,108,38,53,114,,2,203,,72
+2009-10,Public Sector Banks,Nationalised Banks,Andhra Bank,822,54,54,238,74,33,98,180,,1,76,,4
+2009-10,Public Sector Banks,Nationalised Banks,Bank Of Baroda,1782,82,171,236,200,137,125,254,,5,431,,112
+2009-10,Public Sector Banks,Nationalised Banks,Bank Of India,1452,75,116,309,114,37,105,308,,6,317,,44
+2009-10,Public Sector Banks,Nationalised Banks,Bank Of Maharashtra,296,17,42,18,28,14,14,43,,0,95,,16
+2009-10,Public Sector Banks,Nationalised Banks,Canara Bank,2153,105,171,575,272,54,124,471,,5,285,,45
+2009-10,Public Sector Banks,Nationalised Banks,Central Bank Of India,1272,63,111,142,171,47,126,272,,4,255,,65
+2009-10,Public Sector Banks,Nationalised Banks,Corporation Bank,441,21,36,87,46,48,4,67,,0,111,,9
+2009-10,Public Sector Banks,Nationalised Banks,Dena Bank,502,12,22,26,75,56,55,44,,0,181,,21
+2009-10,Public Sector Banks,Nationalised Banks,Indian Bank,758,42,36,76,210,24,60,150,,0,102,,40
+2009-10,Public Sector Banks,Nationalised Banks,Indian Overseas Bank,833,51,47,127,183,13,52,196,,2,106,,39
+2009-10,Public Sector Banks,Nationalised Banks,Oriental Bank Of Commerce,638,38,74,122,57,41,10,126,,0,120,,35
+2009-10,Public Sector Banks,Nationalised Banks,Punjab And Sind Bank,215,17,15,3,28,10,16,58,,0,48,,16
+2009-10,Public Sector Banks,Nationalised Banks,Punjab National Bank,2800,139,303,620,276,134,239,452,,9,472,,119
+2009-10,Public Sector Banks,Nationalised Banks,Syndicate Bank,933,37,66,161,110,47,57,213,,2,175,,45
+2009-10,Public Sector Banks,Nationalised Banks,Uco Bank,811,43,67,66,98,84,47,159,,2,183,,45
+2009-10,Public Sector Banks,Nationalised Banks,Union Bank Of India,1237,65,117,240,161,58,70,185,,4,246,,69
+2009-10,Public Sector Banks,Nationalised Banks,United Bank Of India,309,22,30,21,20,9,25,86,,2,77,,11
+2009-10,Public Sector Banks,Nationalised Banks,Vijaya Bank,322,19,18,67,26,12,9,67,,0,75,,20
+2009-10,Public Sector Banks,Nationalised Banks,IDBI Bank Limited,719,45,48,53,65,131,5,137,,4,189,,17
+2009-10,Public Sector Banks,State Bank Group,State Bank Group,22832,958,1719,6300,1787,912,3283,2825,,44,4091,,607
+2009-10,Public Sector Banks,State Bank Group,State Bank Of India,18939,798,1386,5219,1295,663,2939,2339,,38,3500,,520
+2009-10,Public Sector Banks,State Bank Group,State Bank Of Bikaner And Jaipur,1328,35,141,334,222,107,132,92,,4,214,,21
+2009-10,Public Sector Banks,State Bank Group,State Bank Of Hyderabad,696,25,49,345,47,21,55,90,,0,57,,0
+2009-10,Public Sector Banks,State Bank Group,State Bank Of Indore,473,30,48,43,34,31,52,73,,1,146,,8
+2009-10,Public Sector Banks,State Bank Group,State Bank Of Mysore,350,13,27,131,30,6,46,18,,0,60,,19
+2009-10,Public Sector Banks,State Bank Group,State Bank Of Patiala,468,24,43,101,44,29,35,96,,0,51,,33
+2009-10,Public Sector Banks,State Bank Group,State Bank Of Travancore,578,33,25,127,115,55,24,117,,1,63,,6
+2009-10,Private Sector Banks,Private Sector Banks,Private Sector Banks,22553,1165,1873,4725,1652,2009,67,3369,,41,6582,,401
+2009-10,Private Sector Banks,Old Private Sector Banks,Old Private Sector Banks,1394,68,76,126,319,130,2,286,,4,289,,35
+2009-10,Private Sector Banks,Old Private Sector Banks,Bank Of Rajasthan Ltd,200,3,22,22,24,39,1,24,,2,52,,4
+2009-10,Private Sector Banks,Old Private Sector Banks,Catholic Syrian Bank Ltd,72,3,0,3,31,11,0,9,,0,12,,1
+2009-10,Private Sector Banks,Old Private Sector Banks,City Union Bank Limited,40,1,3,5,8,0,0,17,,0,4,,0
+2009-10,Private Sector Banks,Old Private Sector Banks,The Dhanalakshmi Bank Ltd,44,2,0,5,14,1,0,12,,0,8,,1
+2009-10,Private Sector Banks,Old Private Sector Banks,Federal Bank Ltd,194,6,0,8,68,20,0,42,,0,31,,9
+2009-10,Private Sector Banks,Old Private Sector Banks,Ing Vysya Bank Ltd,323,24,22,31,29,33,1,54,,0,107,,7
+2009-10,Private Sector Banks,Old Private Sector Banks,Jammu And Kashmir Bank Ltd,38,6,7,8,0,4,0,4,,0,6,,2
+2009-10,Private Sector Banks,Old Private Sector Banks,Karnataka Bank Ltd,66,5,3,13,5,2,0,14,,2,19,,2
+2009-10,Private Sector Banks,Old Private Sector Banks,Karur Vysya Bank Ltd,132,3,8,12,41,9,0,44,,0,9,,2
+2009-10,Private Sector Banks,Old Private Sector Banks,Lakshmi Vilas Bank Ltd,50,2,1,3,17,1,0,15,,0,7,,0
+2009-10,Private Sector Banks,Old Private Sector Banks,Nainital Bank Ltd,9,0,1,0,1,0,0,3,,0,1,,3
+2009-10,Private Sector Banks,Old Private Sector Banks,Ratnakar Bank Ltd,2,0,0,0,0,0,0,1,,0,1,,0
+2009-10,Private Sector Banks,Old Private Sector Banks,SBI Commercial And International Bank Ltd,1,0,0,0,0,0,0,1,,0,0,,0
+2009-10,Private Sector Banks,Old Private Sector Banks,South Indian Bank Ltd,123,8,6,12,48,5,0,21,,0,20,,0
+2009-10,Private Sector Banks,Old Private Sector Banks,Tamilnad Mercantile Bank Ltd,100,5,3,4,33,5,0,25,,0,12,,4
+2009-10,Private Sector Banks,New Private Sector Banks,New Private Sector Banks,21159,1097,1797,4599,1333,1879,65,3083,,37,6293,,366
+2009-10,Private Sector Banks,New Private Sector Banks,Axis Bank Limited,2045,101,107,387,86,395,6,312,,8,579,,34
+2009-10,Private Sector Banks,New Private Sector Banks,Development Credit Bank Ltd.,84,5,8,8,9,3,0,13,,0,27,,6
+2009-10,Private Sector Banks,New Private Sector Banks,Hdfc Bank Ltd.,7542,384,301,1716,648,620,33,1141,,17,2354,,162
+2009-10,Private Sector Banks,New Private Sector Banks,ICICI Bank Limited,10328,523,1341,2371,516,671,24,1447,,8,2897,,149
+2009-10,Private Sector Banks,New Private Sector Banks,Indusind Bank Ltd,295,26,19,9,26,55,0,68,,3,79,,4
+2009-10,Private Sector Banks,New Private Sector Banks,Kotak Mahindra Bank Ltd.,826,54,17,105,47,128,2,97,,1,342,,11
+2009-10,Private Sector Banks,New Private Sector Banks,Yes Bank Ltd.,39,4,4,3,1,7,0,5,,0,15,,0
+2009-10,Foreign Banks,Foreign Banks,Foreign Banks,11450,454,268,4258,395,729,65,1134,,20,3808,,91
+2009-10,Foreign Banks,Foreign Banks,Abn Amro Bank N.V.,2143,75,46,829,67,140,13,263,,5,654,,10
+2009-10,Foreign Banks,Foreign Banks,American Express Banking Corp.,83,4,1,35,3,2,1,9,,0,27,,1
+2009-10,Foreign Banks,Foreign Banks,Bank Of America N.T. And S.A.,1,0,1,0,0,0,0,0,,0,0,,0
+2009-10,Foreign Banks,Foreign Banks,Bank Of Bahrain And Kuwait B.S.C.,1,0,0,0,0,0,0,0,,0,1,,0
+2009-10,Foreign Banks,Foreign Banks,Barclays Bank Plc,1106,42,30,327,58,46,5,60,,5,510,,5
+2009-10,Foreign Banks,Foreign Banks,BNP Paribas,1,0,1,0,0,0,0,0,,0,0,,0
+2009-10,Foreign Banks,Foreign Banks,Calyon Bank,1,0,0,0,0,0,0,1,,0,0,,0
+2009-10,Foreign Banks,Foreign Banks,Citibank N.A,2005,69,53,618,65,60,12,185,,0,871,,25
+2009-10,Foreign Banks,Foreign Banks,DBS Bank Ltd.,4,3,1,0,0,0,0,0,,0,0,,0
+2009-10,Foreign Banks,Foreign Banks,Deutsche Bank(Asia),444,13,6,121,13,33,3,51,,1,184,,3
+2009-10,Foreign Banks,Foreign Banks,Hongkong And Shanghai Banking Corpn.Ltd.,3388,146,62,1469,91,248,23,311,,6,958,,27
+2009-10,Foreign Banks,Foreign Banks,Jpmorgan Chase Bank National Association,1,1,0,0,0,0,0,0,,0,0,,0
+2009-10,Foreign Banks,Foreign Banks,Societe Generale,2,0,0,0,0,0,0,1,,0,0,,1
+2009-10,Foreign Banks,Foreign Banks,Sonali Bank,1,0,0,0,0,0,0,0,,0,1,,0
+2009-10,Foreign Banks,Foreign Banks,Standard Chartered Bank,2263,100,67,857,98,200,8,252,,3,600,,19
+2009-10,Foreign Banks,Foreign Banks,State Bank Of Mauritius Ltd,2,0,0,0,0,0,0,0,,0,2,,0
+2009-10,Foreign Banks,Foreign Banks,AB Bank Limited,4,1,0,2,0,0,0,1,,0,0,,0
+2009-10,Others,Others,Others,2371,66,112,271,265,42,111,515,,5,307,,642
+2009-10,Co-Operative Banks,Primary Co-Operative Banks,Primary Co-Operative Banks,183,26,14,1,10,27,1,26,,0,69,,7
+2009-10,Regional Rural Banks,RRBs,RRBs,785,24,83,5,181,18,10,118,,0,236,,92
+2010-11,Scheduled Commercial Banks,Scheduled Commercial Banks,Scheduled Commercial Banks,66927,1660,4010,16871,4293,4018,5810,2879,1706,130,7598,13340,2336
+2010-11,Public Sector Banks,Public Sector Banks,Public Sector Banks,42724,726,3019,9217,3262,1700,5746,1971,120,86,4835,8799,1983
+2010-11,Public Sector Banks,SBI and Associates,SBI and Associates,22307,347,1445,5874,1371,705,4000,936,62,50,2160,4119,720
+2010-11,Public Sector Banks,SBI and Associates,State Bank of India,19435,297,1231,5268,1034,543,3683,797,52,39,1898,3485,652
+2010-11,Public Sector Banks,SBI and Associates,State Bank of Bikaner And Jaipur,1005,17,107,173,85,78,92,86,3,6,87,249,12
+2010-11,Public Sector Banks,SBI and Associates,State Bank of Hyderabad,628,14,36,205,48,36,98,19,2,1,51,94,5
+2010-11,Public Sector Banks,SBI and Associates,State Bank of Mysore,305,4,25,63,13,8,56,5,0,0,26,81,18
+2010-11,Public Sector Banks,SBI and Associates,State Bank of Patiala,548,10,37,142,74,27,65,17,5,4,83,49,30
+2010-11,Public Sector Banks,SBI and Associates,State Bank of Travancore,386,5,9,23,117,13,6,12,0,0,15,161,3
+2010-11,Public Sector Banks,Nationalised Banks,Nationalised Banks,19731,379,1574,3343,1891,995,1746,1035,58,36,2675,4680,1263
+2010-11,Public Sector Banks,Nationalised Banks,Allahabad Bank,834,7,74,71,47,28,67,38,0,1,109,230,113
+2010-11,Public Sector Banks,Nationalised Banks,Andhra Bank,842,14,33,160,104,20,89,56,0,0,132,173,8
+2010-11,Public Sector Banks,Nationalised Banks,Bank of Baroda,2034,52,176,343,133,123,136,90,11,7,219,489,180
+2010-11,Public Sector Banks,Nationalised Banks,Bank of India,1532,21,137,304,76,49,151,63,3,2,181,425,72
+2010-11,Public Sector Banks,Nationalised Banks,Bank of Maharashtra,369,3,36,34,23,24,34,16,2,1,48,119,8
+2010-11,Public Sector Banks,Nationalised Banks,Canara Bank,2047,45,177,393,235,80,192,128,9,3,289,324,83
+2010-11,Public Sector Banks,Nationalised Banks,Central Bank Of India,1495,23,135,130,103,30,195,65,1,0,208,450,101
+2010-11,Public Sector Banks,Nationalised Banks,Corporation Bank,459,8,34,122,38,31,10,17,0,0,52,120,12
+2010-11,Public Sector Banks,Nationalised Banks,Dena Bank,593,5,27,45,14,67,92,10,2,0,47,228,22
+2010-11,Public Sector Banks,Nationalised Banks,Indian Bank,719,14,46,95,224,37,49,75,3,4,83,66,9
+2010-11,Public Sector Banks,Nationalised Banks,Indian Overseas Bank,754,18,46,127,166,35,49,70,4,4,81,113,25
+2010-11,Public Sector Banks,Nationalised Banks,Oriental Bank of Commerce,686,5,64,136,44,43,16,30,3,0,120,160,49
+2010-11,Public Sector Banks,Nationalised Banks,Punjab and Sind Bank,278,5,16,16,46,11,34,4,3,0,49,58,23
+2010-11,Public Sector Banks,Nationalised Banks,Punjab National Bank,2946,42,247,676,175,98,376,128,4,8,387,482,271
+2010-11,Public Sector Banks,Nationalised Banks,Syndicate Bank,969,14,55,197,98,59,69,35,7,0,117,200,84
+2010-11,Public Sector Banks,Nationalised Banks,Uco Bank,922,16,73,82,63,78,77,46,3,0,113,304,36
+2010-11,Public Sector Banks,Nationalised Banks,Union Bank of India,1491,40,92,220,197,82,72,86,1,4,229,285,117
+2010-11,Public Sector Banks,Nationalised Banks,United Bank of India,466,6,38,41,21,19,27,21,1,0,60,193,15
+2010-11,Public Sector Banks,Nationalised Banks,Vijaya Bank,295,6,24,39,31,8,8,17,1,0,56,71,12
+2010-11,Public Sector Banks,Other Public Sector Banks,Other Public Sector Banks,686,35,44,112,53,73,3,40,0,2,95,190,23
+2010-11,Public Sector Banks,Other Public Sector Banks,IDBI Bank Limited,686,35,44,112,53,73,3,40,0,2,95,190,23
+2010-11,Private Sector Banks,Private Sector Banks,Private Sector Banks,17122,641,816,4458,832,1836,43,747,928,25,2323,3378,283
+2010-11,Private Sector Banks,Old Private Sector Banks,Old Private Sector Banks,1179,50,65,149,185,120,1,94,12,1,167,254,30
+2010-11,Private Sector Banks,Old Private Sector Banks,Catholic Syrian Bank Ltd.,43,2,2,2,9,11,0,2,0,0,3,7,0
+2010-11,Private Sector Banks,Old Private Sector Banks,City Union Bank Limited,41,2,3,8,11,1,0,9,0,0,2,4,0
+2010-11,Private Sector Banks,Old Private Sector Banks,Federal Bank Ltd.,190,10,9,22,22,24,0,16,2,0,29,47,3
+2010-11,Private Sector Banks,Old Private Sector Banks,ING Vysya Bank Ltd.,324,20,20,46,27,32,0,21,3,0,51,75,11
+2010-11,Private Sector Banks,Old Private Sector Banks,Jammu and Kashmir Bank Ltd.,47,3,3,9,3,1,0,0,1,0,13,8,5
+2010-11,Private Sector Banks,Old Private Sector Banks,Karnataka Bank Ltd.,74,1,8,17,9,7,1,3,0,0,9,14,2
+2010-11,Private Sector Banks,Old Private Sector Banks,Karur Vysya Bank Ltd.,109,2,8,12,25,11,0,15,1,0,11,16,2
+2010-11,Private Sector Banks,Old Private Sector Banks,Lakshmi Vilas Bank Ltd.,55,3,1,4,19,1,0,9,0,1,10,5,0
+2010-11,Private Sector Banks,Old Private Sector Banks,Nainital Bank Ltd.,22,1,2,2,0,1,0,0,0,0,5,5,5
+2010-11,Private Sector Banks,Old Private Sector Banks,Ratnakar Bank Ltd.,9,1,0,1,2,1,0,0,0,0,1,3,0
+2010-11,Private Sector Banks,Old Private Sector Banks,SBI Commercial and International Bank Ltd.,2,0,0,0,0,0,0,0,0,0,1,1,0
+2010-11,Private Sector Banks,Old Private Sector Banks,South Indian Bank Ltd.,102,0,7,9,27,6,0,8,1,0,11,26,1
+2010-11,Private Sector Banks,Old Private Sector Banks,Tamilnad Mercantile Bank Ltd.,61,1,1,6,14,6,0,8,2,0,8,14,0
+2010-11,Private Sector Banks,Old Private Sector Banks,The Dhanalakshmi Bank Ltd.,100,4,1,11,17,18,0,3,2,0,13,29,1
+2010-11,Private Sector Banks,New Private Sector Banks,New Private Sector Banks,15943,591,751,4309,647,1716,42,653,916,24,2156,3124,253
+2010-11,Private Sector Banks,New Private Sector Banks,Axis Bank Limited,2215,68,155,624,99,346,8,90,79,4,227,392,56
+2010-11,Private Sector Banks,New Private Sector Banks,Development Credit Bank Ltd.,94,4,8,5,5,12,0,5,1,0,12,40,0
+2010-11,Private Sector Banks,New Private Sector Banks,HDFC Bank Ltd.,5590,223,208,1543,245,680,12,256,280,12,553,1195,86
+2010-11,Private Sector Banks,New Private Sector Banks,ICICI Bank Limited,6895,220,323,1967,258,510,19,242,471,5,1223,1205,94
+2010-11,Private Sector Banks,New Private Sector Banks,Indusind Bank Ltd.,373,25,21,42,17,56,1,20,7,0,53,112,7
+2010-11,Private Sector Banks,New Private Sector Banks,Kotak Mahindra Bank Ltd.,728,47,35,110,23,107,1,37,78,3,81,173,9
+2010-11,Private Sector Banks,New Private Sector Banks,Yes Bank Ltd.,48,4,1,18,0,5,1,3,0,0,7,7,1
+2010-11,Foreign Banks,Foreign Banks,Foreign Banks,7081,293,175,3196,199,482,21,161,658,19,440,1163,70
+2010-11,Foreign Banks,Foreign Banks,AB Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Abu Dhabi Commercial Bank LIT,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,American Express Banking Corp.,67,0,5,38,3,0,0,0,10,0,3,8,0
+2010-11,Foreign Banks,Foreign Banks,Antwerp Diamon Bank NV,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Bank Of America NA,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Bank of International Indonesia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Bank of Bahrain And Kuwait B.S.C,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Bank of Ceylon,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Bank of Nova Scotia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Bank of Tokyo-Mistubishi UFJ Ltd;.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Barclays Bank PLC,629,16,16,299,20,38,3,10,107,0,28,73,3
+2010-11,Foreign Banks,Foreign Banks,BNP Paribas,1,0,0,0,1,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Chinatrust Commercial Bank,1,0,0,0,0,0,0,0,0,0,0,1,0
+2010-11,Foreign Banks,Foreign Banks,Citibank N.A,967,35,0,367,31,36,0,22,158,1,64,196,15
+2010-11,Foreign Banks,Foreign Banks,Commercial Bank of Australia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Credit Agricole Corporate & Investment Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Credit Suisse AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,DBS Bank Ltd.,36,0,34,0,0,0,0,0,0,0,0,2,0
+2010-11,Foreign Banks,Foreign Banks,Deutsche Bank(Asia),208,9,3,82,11,12,0,2,17,0,15,41,3
+2010-11,Foreign Banks,Foreign Banks,Firstrand Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Hongkong and Shanghai Banking Corpn. Ltd.,1865,77,34,941,44,126,4,38,161,8,97,292,4
+2010-11,Foreign Banks,Foreign Banks,JP Morgan Chase Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,JSC VTB Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Krung Thai Bank Public Co. Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Mashreqbank PSC,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Mizuhho Corporate Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Oman International Bank S.A.O.G,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Royal Bank of Scotland,1162,39,18,600,20,87,8,21,107,2,63,160,14
+2010-11,Foreign Banks,Foreign Banks,SBER Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Shinhan Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Societe Generale,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Sonali Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,Standard Chartered Bank,2144,117,65,869,69,183,6,68,98,8,170,389,31
+2010-11,Foreign Banks,Foreign Banks,State Bank of Mauritius Ltd.,1,0,0,0,0,0,0,0,0,0,0,1,0
+2010-11,Foreign Banks,Foreign Banks,United Overseas Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Foreign Banks,Foreign Banks,UBS AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2010-11,Others,Others,Others,3217,36,111,199,146,78,109,39,14,10,481,397,1566
+2010-11,Co-Operative Banks,Primary Cooperative Banks,Primary Cooperative Banks,255,3,4,17,3,35,0,7,0,5,27,149,1
+2010-11,Regional Rural Banks,RRBS,RRBS,875,28,91,29,122,18,8,37,2,1,98,240,167
+2011-12,Category Summary,Scheduled Commercial Banks,SCHEDULED COMMERCIAL BANKS,68332,8142,3757,14237,5594,3714,5845,6960,451,157,6830,10188,2457
+2011-12,Category Summary,Public Sector Banks,PUBLIC SECTOR BANKS,48180,5742,2806,9221,3937,1833,5793,4408,145,119,4481,7539,2156
+2011-12,Category Summary,SBI and Associates,SBI AND ASSOCIATES,25854,2607,1311,5998,1851,863,3818,1965,87,60,2214,4160,920
+2011-12,Individual Bank,SBI and Associates,State Bank of India,22418,2109,1138,5198,1386,670,3466,1664,80,56,1930,3877,844
+2011-12,Individual Bank,SBI and Associates,State Bank of Bikaner & Jaipur,1111,209,57,194,175,72,124,80,1,1,74,93,31
+2011-12,Individual Bank,SBI and Associates,State Bank of Hyderabad,778,81,34,272,62,38,68,73,4,0,96,48,2
+2011-12,Individual Bank,SBI and Associates,State Bank of Mysore,316,39,14,67,21,10,37,49,0,0,20,55,4
+2011-12,Individual Bank,SBI and Associates,State Bank of Patiala,609,110,39,150,69,17,68,25,0,1,65,30,35
+2011-12,Individual Bank,SBI and Associates,State Bank of Travancore,622,59,29,117,138,56,55,74,2,2,29,57,4
+2011-12,Category Summary,Nationalised Banks,NATIONALISED BANKS,21406,3003,1429,3127,1980,928,1974,2331,54,55,2147,3156,1222
+2011-12,Individual Bank,Nationalised Banks,Allahabad Bank,964,95,60,75,62,26,104,121,2,2,122,181,114
+2011-12,Individual Bank,Nationalised Banks,Andhra Bank,745,99,44,138,78,32,88,108,3,1,101,40,13
+2011-12,Individual Bank,Nationalised Banks,Bank of Baroda,2063,275,114,260,160,125,123,222,3,1,181,414,185
+2011-12,Individual Bank,Nationalised Banks,Bank of India,1808,193,152,288,124,57,129,205,6,4,192,384,74
+2011-12,Individual Bank,Nationalised Banks,Bank of Maharashtra,416,66,21,42,29,48,28,38,0,0,28,111,5
+2011-12,Individual Bank,Nationalised Banks,Canara Bank,1986,362,141,338,235,54,190,224,10,4,167,178,83
+2011-12,Individual Bank,Nationalised Banks,Central Bank of India,1528,215,123,136,151,30,231,178,2,6,164,212,80
+2011-12,Individual Bank,Nationalised Banks,Corporation Bank,515,44,33,111,40,68,5,90,1,2,58,59,4
+2011-12,Individual Bank,Nationalised Banks,Dena Bank,547,62,27,44,21,68,68,50,1,6,33,160,7
+2011-12,Individual Bank,Nationalised Banks,Indian Bank,847,183,44,113,219,27,78,51,1,1,68,55,7
+2011-12,Individual Bank,Nationalised Banks,Indian Overseas Bank,995,210,75,179,141,32,75,75,2,3,101,74,28
+2011-12,Individual Bank,Nationalised Banks,Oriental Bank of Commerce,663,87,40,100,54,30,7,92,1,6,102,95,49
+2011-12,Individual Bank,Nationalised Banks,Punjab and Sind Bank,332,58,33,8,34,14,27,43,1,0,42,37,35
+2011-12,Individual Bank,Nationalised Banks,Punjab National Bank,3535,430,253,752,222,111,486,191,4,5,393,395,293
+2011-12,Individual Bank,Nationalised Banks,Syndicate Bank,899,144,49,108,91,60,70,121,2,3,89,108,54
+2011-12,Individual Bank,Nationalised Banks,UCO Bank,1080,130,79,86,93,70,120,134,6,4,84,238,36
+2011-12,Individual Bank,Nationalised Banks,Union Bank of India,1662,237,110,262,131,49,109,204,5,6,153,277,119
+2011-12,Individual Bank,Nationalised Banks,United Bank of India,490,61,18,45,44,11,28,129,3,1,36,94,20
+2011-12,Individual Bank,Nationalised Banks,Vijaya Bank,331,52,13,42,51,16,8,55,1,0,33,44,16
+2011-12,Category Summary,Other Public Sector Banks,OTHER PUBLIC SECTOR BANKS,920,132,66,96,106,42,1,112,4,4,120,223,14
+2011-12,Individual Bank,Other Public Sector Banks,IDBI Ltd.,920,132,66,96,106,42,1,112,4,4,120,223,14
+2011-12,Category Summary,Old Private Sector Banks,OLD PRIVATE SECTOR BANKS,1569,250,82,141,335,163,1,192,8,4,178,181,34
+2011-12,Individual Bank,Old Private Sector Banks,Catholic Syrian Bank Ltd.,67,5,1,8,28,6,0,3,0,0,8,7,1
+2011-12,Individual Bank,Old Private Sector Banks,City Union Bank Ltd,42,15,1,3,8,3,0,1,0,0,9,2,0
+2011-12,Individual Bank,Old Private Sector Banks,Dhanalaxmi Bank Ltd.,153,21,5,15,35,33,0,19,2,0,12,11,0
+2011-12,Individual Bank,Old Private Sector Banks,Federal Bank Limited,252,27,24,23,74,25,0,31,1,1,14,30,2
+2011-12,Individual Bank,Old Private Sector Banks,ING Vysya Bank,486,76,24,30,87,50,0,80,4,2,57,67,9
+2011-12,Individual Bank,Old Private Sector Banks,Jammu & Kashmir Bank,57,9,6,10,2,3,1,4,0,0,7,11,4
+2011-12,Individual Bank,Old Private Sector Banks,Karnataka Bank Ltd.,72,5,3,18,2,1,0,17,0,0,12,7,7
+2011-12,Individual Bank,Old Private Sector Banks,Karur Vysya Bank Ltd,128,27,8,12,25,16,0,10,0,0,21,7,2
+2011-12,Individual Bank,Old Private Sector Banks,Lakshmi Vilas Bank Ltd.,49,13,2,4,10,3,0,6,0,0,3,7,1
+2011-12,Individual Bank,Old Private Sector Banks,Nainital Bank Ltd.,17,3,1,0,0,0,0,1,0,0,2,3,7
+2011-12,Individual Bank,Old Private Sector Banks,Ratnakar Bank Ltd.,6,4,0,0,0,0,0,0,0,0,1,1,0
+2011-12,Individual Bank,Old Private Sector Banks,South Indian Bank Ltd,169,21,2,16,46,16,0,12,0,1,28,26,1
+2011-12,Individual Bank,Old Private Sector Banks,Tamilnadu Mercantile Bank Ltd.,71,24,5,2,18,7,0,8,1,0,4,2,0
+2011-12,Category Summary,New Private Sector Banks,NEW PRIVATE SECTOR BANKS,13515,1644,704,3104,993,1307,38,1703,215,29,1646,1920,212
+2011-12,Individual Bank,New Private Sector Banks,Axis Bank Ltd.,2404,316,154,549,170,301,8,197,15,7,306,350,31
+2011-12,Individual Bank,New Private Sector Banks,Development Credit Bank Ltd.,94,8,1,6,17,9,0,15,0,0,18,20,0
+2011-12,Individual Bank,New Private Sector Banks,HDFC Bank Ltd.,4976,531,223,1153,336,562,8,804,77,8,596,603,75
+2011-12,Individual Bank,New Private Sector Banks,ICICI Bank Ltd.,4771,571,259,1211,376,272,22,559,105,12,533,762,89
+2011-12,Individual Bank,New Private Sector Banks,IndusInd Bank Ltd,440,69,23,62,13,63,0,48,10,0,63,80,9
+2011-12,Individual Bank,New Private Sector Banks,Kotak Mahindra Bank Ltd,720,125,37,110,72,92,0,71,8,2,105,92,6
+2011-12,Individual Bank,New Private Sector Banks,Yes Bank Ltd.,110,24,7,13,9,8,0,9,0,0,25,13,2
+2011-12,Category Summary,Foreign Banks in India,FOREIGN BANKS IN INDIA,5068,506,165,1771,329,411,13,657,83,5,525,548,55
+2011-12,Individual Bank,Foreign Banks in India,AB Bank Ltd.,2,0,0,0,0,0,0,0,0,0,1,1,0
+2011-12,Individual Bank,Foreign Banks in India,American Express Bank,68,8,0,43,2,0,0,3,2,0,2,8,0
+2011-12,Individual Bank,Foreign Banks in India,Bank of America,7,3,1,0,0,1,0,1,0,0,1,0,0
+2011-12,Individual Bank,Foreign Banks in India,Bank of Ceylon,1,1,0,0,0,0,0,0,0,0,0,0,0
+2011-12,Individual Bank,Foreign Banks in India,Bank of Nova Scotia,6,0,0,0,1,0,0,1,0,0,4,0,0
+2011-12,Individual Bank,Foreign Banks in India,Bank of Tokyo Mitsubishi UFJ Ltd.,1,0,0,0,0,0,0,1,0,0,0,0,0
+2011-12,Individual Bank,Foreign Banks in India,Barclays Bank,337,27,10,132,35,7,2,43,13,0,28,37,3
+2011-12,Individual Bank,Foreign Banks in India,Citibank,746,82,42,269,56,42,2,67,3,0,86,85,12
+2011-12,Individual Bank,Foreign Banks in India,DBS Ltd.,5,1,0,0,1,0,0,0,0,0,2,0,1
+2011-12,Individual Bank,Foreign Banks in India,Deutsche Bank,174,17,4,17,27,27,1,41,2,0,18,18,2
+2011-12,Individual Bank,Foreign Banks in India,HSBC,1106,107,44,423,38,107,1,109,26,1,99,140,11
+2011-12,Individual Bank,Foreign Banks in India,ROYAL BANK OF SCOTLAND,425,42,12,168,23,32,2,53,4,0,34,46,9
+2011-12,Individual Bank,Foreign Banks in India,Sonali Bank,3,0,0,0,0,0,0,1,0,0,0,1,1
+2011-12,Individual Bank,Foreign Banks in India,Standard Chartered Bank,2187,218,52,719,146,195,5,337,33,4,250,212,16
+2012-13,Category Summary,Public Sector Banks,PUBLIC SECTOR BANKS,44742,2628,1976,10067,4152,1748,5614,4888,97,28,5068,6813,1663
+2012-13,Individual Bank,SBI and Associates,STATE BANK OF INDIA,20030,1066,815,5461,1447,560,3261,1934,51,14,2008,2720,693
+2012-13,Individual Bank,SBI and Associates,STATE BANK OF BIKANER AND JAIPUR,1171,74,118,165,191,87,146,169,0,3,73,133,12
+2012-13,Individual Bank,SBI and Associates,STATE BANK OF HYDERABAD,643,29,21,185,63,29,53,35,1,0,135,78,14
+2012-13,Individual Bank,SBI and Associates,STATE BANK OF MYSORE,266,19,8,60,23,3,41,10,1,0,34,48,19
+2012-13,Individual Bank,SBI and Associates,STATE BANK OF PATIALA,498,40,16,152,52,13,56,23,2,0,49,69,26
+2012-13,Individual Bank,SBI and Associates,STATE BANK OF TRAVANCORE,525,34,18,83,84,56,39,56,1,0,55,90,9
+2012-13,Category Summary,SBI and Associates,TOTAL( SBI AND ASSOCIATES ),23133,1262,996,6106,1860,748,3596,2227,56,17,2354,3138,773
+2012-13,Individual Bank,Nationalised Banks,ALLAHABAD BANK,908,55,45,105,118,32,103,136,3,0,103,151,57
+2012-13,Individual Bank,Nationalised Banks,ANDHRA BANK,556,42,14,113,42,24,56,31,0,1,166,45,22
+2012-13,Individual Bank,Nationalised Banks,BANK OF BARODA,2117,87,83,291,206,136,150,368,1,0,240,479,76
+2012-13,Individual Bank,Nationalised Banks,BANK OF INDIA,1649,82,72,298,134,96,159,203,1,2,214,304,84
+2012-13,Individual Bank,Nationalised Banks,BANK OF MAHARASHTRA,384,15,14,49,34,41,26,37,4,1,49,100,14
+2012-13,Individual Bank,Nationalised Banks,CANARA BANK,1769,155,83,351,214,56,182,206,3,0,192,247,80
+2012-13,Individual Bank,Nationalised Banks,CENTRAL BANK OF INDIA,1514,84,81,185,155,40,231,198,3,2,164,270,101
+2012-13,Individual Bank,Nationalised Banks,CORPORATION BANK,568,46,22,148,67,31,5,56,0,0,101,80,12
+2012-13,Individual Bank,Nationalised Banks,DENA BANK,539,54,22,29,53,80,42,45,2,0,39,152,21
+2012-13,Individual Bank,Nationalised Banks,INDIAN BANK,907,50,40,112,216,28,73,133,4,0,107,116,28
+2012-13,Individual Bank,Nationalised Banks,INDIAN OVERSEAS BANK,1156,80,54,233,185,56,101,162,3,1,122,125,34
+2012-13,Individual Bank,Nationalised Banks,ORIENTAL BANK OF COMMERCE,613,40,33,157,52,28,11,71,3,0,104,83,31
+2012-13,Individual Bank,Nationalised Banks,PUNJAB AND SIND BANK,294,24,16,25,23,5,29,23,1,0,45,73,30
+2012-13,Individual Bank,Nationalised Banks,PUNJAB NATIONAL BANK,3325,165,145,901,262,91,418,390,3,0,382,465,103
+2012-13,Individual Bank,Nationalised Banks,SYNDICATE BANK,926,76,34,171,75,57,92,79,1,1,165,140,35
+2012-13,Individual Bank,Nationalised Banks,UCO BANK,1085,101,59,124,101,39,175,116,3,2,136,179,50
+2012-13,Individual Bank,Nationalised Banks,UNION BANK OF INDIA,1610,83,65,341,137,65,98,224,2,0,208,311,76
+2012-13,Individual Bank,Nationalised Banks,UNITED BANK OF INDIA,555,40,42,104,88,23,48,47,1,0,49,111,2
+2012-13,Individual Bank,Nationalised Banks,VIJAYA BANK,318,24,8,68,43,16,18,32,2,0,37,54,16
+2012-13,Category Summary,Nationalised Banks,TOTAL(OTHER THAN SBI ASSOCIATES),20793,1303,932,3805,2205,944,2017,2557,40,10,2623,3485,872
+2012-13,Individual Bank,Other Public Sector Banks,IDBI BANK LIMITED,816,63,48,156,87,56,1,104,1,1,91,190,18
+2012-13,Category Summary,Other Public Sector Banks,TOTAL(OTHER PSBs),816,63,48,156,87,56,1,104,1,1,91,190,18
+2012-13,Individual Bank,Old Private Sector Banks,CATHOLIC SYRIAN BANK LTD,66,3,1,1,21,9,1,1,0,0,12,17,0
+2012-13,Individual Bank,Old Private Sector Banks,CITY UNION BANK LIMITED,85,6,5,10,26,13,0,9,0,0,8,8,0
+2012-13,Individual Bank,Old Private Sector Banks,FEDERAL BANK LTD,261,13,6,36,33,24,0,14,0,1,50,80,4
+2012-13,Individual Bank,Old Private Sector Banks,ING VYSYA BANK LTD,383,34,15,34,38,45,9,31,2,0,75,89,11
+2012-13,Individual Bank,Old Private Sector Banks,JAMMU AND KASHMIR BANK LTD,102,6,0,25,6,3,2,7,0,0,34,14,5
+2012-13,Individual Bank,Old Private Sector Banks,KARNATAKA BANK LTD,82,7,3,25,7,3,0,7,2,0,12,13,3
+2012-13,Individual Bank,Old Private Sector Banks,KARUR VYSYA BANK LTD,169,19,14,23,19,4,0,27,0,0,34,23,6
+2012-13,Individual Bank,Old Private Sector Banks,LAKSHMI VILAS BANK LTD,91,9,2,12,24,7,1,9,0,0,13,12,2
+2012-13,Individual Bank,Old Private Sector Banks,NAINITAL BANK LTD,23,1,0,0,3,3,0,3,0,0,6,5,2
+2012-13,Individual Bank,Old Private Sector Banks,RATNAKAR BANK LTD,16,2,0,0,0,2,0,1,0,0,3,6,2
+2012-13,Individual Bank,Old Private Sector Banks,SOUTH INDIAN BANK LTD,137,14,8,20,28,9,0,17,0,2,16,21,2
+2012-13,Individual Bank,Old Private Sector Banks,TAMILNAD MERCANTILE BANK LTD,95,11,8,5,19,7,0,20,1,0,16,7,1
+2012-13,Individual Bank,Old Private Sector Banks,THE DHANALAKSHMI BANK LTD,80,8,1,5,14,3,0,12,0,0,24,13,0
+2012-13,Category Summary,Old Private Sector Banks,TOTAL (OLD Pvt SECTOR BANKS),1590,133,63,196,238,132,13,158,5,3,303,308,38
+2012-13,Individual Bank,New Private Sector Banks,AXIS BANK LIMITED,2828,146,108,783,149,469,1,237,12,2,353,533,35
+2012-13,Individual Bank,New Private Sector Banks,DEVELOPMENT CREDIT BANK LTD.,66,7,0,4,7,6,0,6,0,0,14,19,3
+2012-13,Individual Bank,New Private Sector Banks,HDFC BANK LTD.,5143,268,127,1842,286,510,6,433,82,3,550,979,57
+2012-13,Individual Bank,New Private Sector Banks,ICICI BANK LIMITED,4571,256,171,1603,419,287,9,381,77,3,564,709,92
+2012-13,Individual Bank,New Private Sector Banks,INDUSIND BANK LTD,507,39,27,112,23,86,0,43,4,2,64,100,7
+2012-13,Individual Bank,New Private Sector Banks,KOTAK MAHINDRA BANK LTD.,800,65,23,192,41,97,1,80,13,0,128,145,15
+2012-13,Individual Bank,New Private Sector Banks,YES BANK LTD.,148,15,4,24,4,15,0,20,0,0,29,34,3
+2012-13,Category Summary,New Private Sector Banks,TOTAL (NEW Pvt SECTOR BANKS),14063,796,460,4560,929,1470,17,1200,188,10,1702,2519,212
+2012-13,Individual Bank,Foreign Banks in India,ABU DHABI COMMERCIAL BANK LTD,2,1,0,0,0,0,0,0,0,0,1,0,0
+2012-13,Individual Bank,Foreign Banks in India,AMERICAN EXPRESS BANKING CORP.,79,2,0,59,0,3,0,5,0,0,5,4,1
+2012-13,Individual Bank,Foreign Banks in India,BANK OF AMERICA N.T. AND S.A.,3,0,1,0,0,0,0,1,0,0,1,0,0
+2012-13,Individual Bank,Foreign Banks in India,BANK OF BAHRAIN AND KUWAIT B.S.C.,1,0,0,0,0,0,0,0,0,0,1,0,0
+2012-13,Individual Bank,Foreign Banks in India,BARCLAYS BANK PLC,163,4,2,92,15,2,0,6,7,0,10,22,3
+2012-13,Individual Bank,Foreign Banks in India,BNP PARIBAS,4,1,0,0,0,0,0,0,0,0,2,1,0
+2012-13,Individual Bank,Foreign Banks in India,CHINATRUST COMMERCIAL BANK,2,0,0,0,0,0,0,0,0,0,2,0,0
+2012-13,Individual Bank,Foreign Banks in India,CITIBANK N.A,778,35,10,386,28,44,1,41,2,1,82,136,12
+2012-13,Individual Bank,Foreign Banks in India,DBS BANK LTD.,1,0,0,0,0,0,0,0,0,0,0,1,0
+2012-13,Individual Bank,Foreign Banks in India,DEUTSCHE BANK AG,62,5,1,10,5,6,0,2,1,0,16,13,3
+2012-13,Individual Bank,Foreign Banks in India,HONGKONG AND SHANGHAI BANKING CORPN.LTD.,559,24,8,298,28,41,1,19,7,0,52,76,5
+2012-13,Individual Bank,Foreign Banks in India,JPMORGAN CHASE BANK NATIONAL ASSOCIATION,1,0,0,1,0,0,0,0,0,0,0,0,0
+2012-13,Individual Bank,Foreign Banks in India,ROYAL BANK OF SCOTLAND,260,9,1,138,10,18,0,10,6,0,30,37,1
+2012-13,Individual Bank,Foreign Banks in India,STANDARD CHARTERED BANK,2944,78,32,1805,81,193,0,192,22,0,207,326,8
+2012-13,Individual Bank,Foreign Banks in India,STATE BANK OF MAURITIUS LTD,1,0,0,0,0,0,0,0,0,0,1,0,0
+2012-13,Category Summary,Foreign Banks in India,TOTAL (FOREIGN BANKS),4860,159,55,2789,167,307,2,276,45,1,410,616,33
+2012-13,Category Summary,Primary Cooperative Banks,Primary Urban Co-operative Banks,335,20,2,9,24,15,0,13,1,0,61,176,14
+2012-13,Category Summary,RRBs,RRBs,1154,79,43,19,260,65,7,251,4,1,126,191,108
+2013-14,Category Summary,Scheduled Commercial Banks,SCHEDULED COMMERCIAL BANKS,70804,3832,2562,18204,5280,4372,6471,6248,277,56,8777,12573,2152
+2013-14,Category Summary,Public Sector Banks,PUBLIC SECTOR BANKS,48759,2785,1978,10147,4132,2319,6444,4679,68,45,5737,8673,1752
+2013-14,Individual Bank,SBI and Associates,STATE BANK OF INDIA,21208,1227,809,4994,1582,961,3677,1862,37,21,2145,3194,699
+2013-14,Individual Bank,SBI and Associates,STATE BANK OF BIKANER AND JAIPUR,1132,70,54,155,132,93,189,213,0,0,82,134,10
+2013-14,Individual Bank,SBI and Associates,STATE BANK OF HYDERABAD,633,28,25,179,42,14,80,41,0,1,142,64,17
+2013-14,Individual Bank,SBI and Associates,STATE BANK OF MYSORE,273,48,8,49,54,7,29,16,0,0,28,28,6
+2013-14,Individual Bank,SBI and Associates,STATE BANK OF PATIALA,471,12,16,107,22,16,72,31,1,0,97,80,17
+2013-14,Individual Bank,SBI and Associates,STATE BANK OF TRAVANCORE,651,30,27,98,109,55,71,59,2,1,90,101,8
+2013-14,Category Summary,SBI and Associates,TOTAL( SBI AND ASSOCIATES ),24368,1415,939,5582,1941,1146,4118,2222,40,23,2584,3601,757
+2013-14,Individual Bank,Nationalised Banks,ALLAHABAD BANK,980,61,53,100,62,45,98,105,2,1,115,262,76
+2013-14,Individual Bank,Nationalised Banks,ANDHRA BANK,574,29,28,121,51,19,50,48,1,1,154,41,31
+2013-14,Individual Bank,Nationalised Banks,BANK OF BARODA,2409,143,140,384,156,118,199,367,2,0,224,570,106
+2013-14,Individual Bank,Nationalised Banks,BANK OF INDIA,2032,97,113,303,118,85,282,231,1,2,214,481,105
+2013-14,Individual Bank,Nationalised Banks,BANK OF MAHARASHTRA,479,26,14,72,37,65,29,49,3,0,45,134,5
+2013-14,Individual Bank,Nationalised Banks,CANARA BANK,2055,146,60,402,237,76,183,185,2,1,291,403,69
+2013-14,Individual Bank,Nationalised Banks,CENTRAL BANK OF INDIA,1645,70,83,252,138,53,222,191,2,4,164,363,103
+2013-14,Individual Bank,Nationalised Banks,CORPORATION BANK,682,48,20,204,88,35,14,43,2,1,123,92,12
+2013-14,Individual Bank,Nationalised Banks,DENA BANK,575,75,9,49,52,47,88,44,0,3,47,145,16
+2013-14,Individual Bank,Nationalised Banks,INDIAN BANK,1257,64,34,162,364,30,101,109,2,2,187,181,21
+2013-14,Individual Bank,Nationalised Banks,INDIAN OVERSEAS BANK,1335,70,52,245,250,65,95,117,0,0,197,215,29
+2013-14,Individual Bank,Nationalised Banks,ORIENTAL BANK OF COMMERCE,631,26,30,164,44,35,11,53,0,0,118,124,26
+2013-14,Individual Bank,Nationalised Banks,PUNJAB AND SIND BANK,292,7,15,16,21,8,29,25,0,1,76,72,22
+2013-14,Individual Bank,Nationalised Banks,PUNJAB NATIONAL BANK,3679,174,144,1065,153,154,473,271,3,2,462,655,123
+2013-14,Individual Bank,Nationalised Banks,SYNDICATE BANK,1117,54,35,203,84,63,97,96,0,1,209,224,51
+2013-14,Individual Bank,Nationalised Banks,UCO BANK,1046,56,66,105,70,68,140,138,1,1,107,235,59
+2013-14,Individual Bank,Nationalised Banks,UNION BANK OF INDIA,1945,143,77,416,130,99,147,186,5,1,207,454,80
+2013-14,Individual Bank,Nationalised Banks,UNITED BANK OF INDIA,660,31,29,101,42,53,56,94,0,0,64,162,28
+2013-14,Individual Bank,Nationalised Banks,VIJAYA BANK,317,19,14,54,39,19,11,31,0,0,39,78,13
+2013-14,Category Summary,Nationalised Banks,TOTAL(OTHER THAN SBI & ASSOCIATES),23710,1339,1016,4418,2136,1137,2325,2383,26,21,3043,4891,975
+2013-14,Individual Bank,Other Public Sector Banks,IDBI BANK LIMITED,681,31,23,147,55,36,1,74,2,1,110,181,20
+2013-14,Category Summary,Other Public Sector Banks,TOTAL(OTHER PSBs),681,31,23,147,55,36,1,74,2,1,110,181,20
+2013-14,Individual Bank,Old Private Sector Banks,CATHOLIC SYRIAN BANK LTD,75,5,2,4,13,10,0,1,0,0,14,25,1
+2013-14,Individual Bank,Old Private Sector Banks,CITY UNION BANK LIMITED,125,10,6,8,33,16,0,10,0,1,25,14,2
+2013-14,Individual Bank,Old Private Sector Banks,FEDERAL BANK LTD,251,7,9,29,34,25,0,9,2,1,49,83,3
+2013-14,Individual Bank,Old Private Sector Banks,ING VYSYA BANK LTD,364,15,8,56,26,58,1,40,1,0,63,86,10
+2013-14,Individual Bank,Old Private Sector Banks,JAMMU AND KASHMIR BANK LTD,108,3,2,21,2,0,3,7,0,0,50,19,1
+2013-14,Individual Bank,Old Private Sector Banks,KARNATAKA BANK LTD,134,14,4,33,7,2,0,14,0,0,21,34,5
+2013-14,Individual Bank,Old Private Sector Banks,KARUR VYSYA BANK LTD,194,15,7,24,25,20,0,20,1,1,45,35,1
+2013-14,Individual Bank,Old Private Sector Banks,LAKSHMI VILAS BANK LTD,126,4,5,13,54,5,0,13,0,0,21,11,0
+2013-14,Individual Bank,Old Private Sector Banks,NAINITAL BANK LTD,15,2,0,0,0,0,0,1,0,0,6,2,4
+2013-14,Individual Bank,Old Private Sector Banks,RATNAKAR BANK LTD,48,4,1,8,4,2,0,3,0,0,8,18,0
+2013-14,Individual Bank,Old Private Sector Banks,SOUTH INDIAN BANK LTD,199,13,20,38,24,25,0,16,2,0,16,41,4
+2013-14,Individual Bank,Old Private Sector Banks,TAMILNAD MERCANTILE BANK LTD,127,5,3,9,38,4,0,9,1,1,24,31,2
+2013-14,Individual Bank,Old Private Sector Banks,THE DHANALAKSHMI BANK LTD,77,5,2,10,7,12,0,3,0,0,13,25,0
+2013-14,Category Summary,Old Private Sector Banks,TOTAL (OLD Pvt SECTOR BANKS),1843,102,69,253,267,179,4,146,7,4,355,424,33
+2013-14,Individual Bank,New Private Sector Banks,AXIS BANK LIMITED,3139,132,100,925,119,502,1,265,10,0,424,599,62
+2013-14,Individual Bank,New Private Sector Banks,DEVELOPMENT CREDIT BANK LTD.,100,6,0,8,11,8,0,5,0,0,18,43,1
+2013-14,Individual Bank,New Private Sector Banks,HDFC BANK LTD.,4822,213,112,1733,190,538,8,319,64,1,643,891,110
+2013-14,Individual Bank,New Private Sector Banks,ICICI BANK LIMITED,5325,303,172,1823,321,343,10,416,70,4,801,941,121
+2013-14,Individual Bank,New Private Sector Banks,INDUSIND BANK LTD,552,36,20,133,24,68,0,50,4,0,87,117,13
+2013-14,Individual Bank,New Private Sector Banks,KOTAK MAHINDRA BANK LTD.,961,91,12,263,55,92,0,80,16,1,221,120,10
+2013-14,Individual Bank,New Private Sector Banks,YES BANK LTD.,287,30,13,82,2,25,0,22,0,1,48,62,2
+2013-14,Category Summary,New Private Sector Banks,TOTAL (NEW Pvt SECTOR BANKS),15186,811,429,4967,722,1576,19,1157,164,7,2242,2773,319
+2013-14,Individual Bank,Foreign Banks in India,AB Bank Ltd.,3,0,0,2,0,0,0,0,0,0,0,1,0
+2013-14,Individual Bank,Foreign Banks in India,Abu Dhabi Commercial Bank Ltd.,1,0,0,0,0,0,0,0,0,0,0,1,0
+2013-14,Individual Bank,Foreign Banks in India,American Express Banking Corp.,80,0,0,63,0,2,0,1,0,0,4,8,2
+2013-14,Individual Bank,Foreign Banks in India,Antwerp Diamond Bank NV,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Australia and New Zealand Banking Group Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,BNP Paribas,1,0,0,0,0,0,0,0,0,0,1,0,0
+2013-14,Individual Bank,Foreign Banks in India,Bank International Indonesia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Bank of America National Association,4,2,1,0,0,0,0,0,0,0,0,1,0
+2013-14,Individual Bank,Foreign Banks in India,Bank of Bahrain & Kuwait B.S.C.,2,1,0,0,0,1,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Bank of Ceylon,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Bank of Nova Scotia,1,0,0,0,0,0,0,0,0,0,0,1,0
+2013-14,Individual Bank,Foreign Banks in India,Barclays Bank PLC,87,0,1,43,5,4,0,2,2,0,11,18,1
+2013-14,Individual Bank,Foreign Banks in India,Chinatrust Commercial Bank,2,0,0,0,0,0,0,0,0,0,1,1,0
+2013-14,Individual Bank,Foreign Banks in India,Citibank N.A.,775,46,29,326,19,52,0,56,4,0,85,147,11
+2013-14,Individual Bank,Foreign Banks in India,Commonwealth Bank of Australia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Credit Agricole Corporate and Investment,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Credit Suisse AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,DBS Bank Ltd.,8,2,0,0,1,0,0,1,0,0,0,3,1
+2013-14,Individual Bank,Foreign Banks in India,Deutsche Bank (Asia),67,4,3,12,2,8,0,4,1,0,20,13,0
+2013-14,Individual Bank,Foreign Banks in India,First Rand Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,HSBC Bank Oman S.A.O.G,6,2,0,1,0,0,0,0,0,0,1,1,1
+2013-14,Individual Bank,Foreign Banks in India,HSBC Ltd.,320,18,10,116,13,24,0,27,2,0,36,66,8
+2013-14,Individual Bank,Foreign Banks in India,Industrial and Commercial Bank of China,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,JPMorgan Chase Bank National Association,1,0,0,0,0,0,0,0,0,0,0,1,0
+2013-14,Individual Bank,Foreign Banks in India,JSC VTB Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Krung Thai Bank Public Co. Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Mashreqbank PSC,2,0,0,1,0,0,0,0,0,0,0,1,0
+2013-14,Individual Bank,Foreign Banks in India,Mizuho Corporate Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,National Australia Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Rabobank International,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Sber Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Shinhan Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Societe Generale,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Sonali Bank,2,0,0,0,1,1,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Standard Chartered Bank,3357,52,38,2139,100,189,4,156,19,0,253,389,18
+2013-14,Individual Bank,Foreign Banks in India,State Bank of Mauritius Ltd.,1,0,0,0,0,0,0,0,0,0,1,0,0
+2013-14,Individual Bank,Foreign Banks in India,Sumitomo Mitsui Banking Corporation,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,The Bank of Tokyo-Mitsubishi UFJ Ltd.,1,0,0,0,0,0,0,0,0,0,1,0,0
+2013-14,Individual Bank,Foreign Banks in India,The Royal Bank of Scotland N V,295,7,4,134,18,17,0,19,10,0,29,51,6
+2013-14,Individual Bank,Foreign Banks in India,UBS AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,United Overseas Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,WestPac Banking Corporation,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Individual Bank,Foreign Banks in India,Woori Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2013-14,Category Summary,Foreign Banks in India,TOTAL (FOREIGN BANKS),5016,134,86,2837,159,298,4,266,38,0,443,703,48
+2013-14,Category Summary,Primary Cooperative Banks,Primary Urban Co-operative Banks,389,20,6,20,11,26,0,6,0,0,64,225,11
+2013-14,Category Summary,RRBs,RRBs,1201,90,47,28,204,67,7,132,6,0,127,333,160
+2014-15,Category Summary,Scheduled Commercial Banks,SCHEDULED COMMERCIAL BANKS,78599,4661,2700,18123,4846,5510,5777,8440,347,61,14482,16410,3774
+2014-15,Category Summary,Public Sector Banks,PUBLIC SECTOR BANKS,55424,3082,2096,11016,3458,2876,5705,6076,115,44,8389,10765,1802
+2014-15,Individual Bank,SBI and Associates,STATE BANK OF INDIA,23178,1224,789,5378,1107,1232,3275,2331,50,16,2965,4128,683
+2014-15,Individual Bank,SBI and Associates,STATE BANK OF BIKANER AND JAIPUR,1176,80,46,171,77,72,243,165,1,0,249,51,21
+2014-15,Individual Bank,SBI and Associates,STATE BANK OF HYDERABAD,611,19,19,134,48,17,54,57,1,2,145,68,47
+2014-15,Individual Bank,SBI and Associates,STATE BANK OF MYSORE,298,26,21,52,30,19,17,46,0,1,62,22,2
+2014-15,Individual Bank,SBI and Associates,STATE BANK OF PATIALA,498,27,13,100,25,22,74,23,0,0,112,97,5
+2014-15,Individual Bank,SBI and Associates,STATE BANK OF TRAVANCORE,770,39,24,120,151,48,44,37,1,2,85,192,27
+2014-15,Category Summary,SBI and Associates,TOTAL( SBI & ASSOCIATES ),26531,1415,912,5955,1438,1410,3707,2659,53,21,3618,4558,785
+2014-15,Individual Bank,Nationalised Banks,ALLAHABAD BANK,1099,70,39,137,65,73,91,147,7,1,173,246,50
+2014-15,Individual Bank,Nationalised Banks,ANDHRA BANK,649,24,19,154,40,28,37,60,1,0,159,61,66
+2014-15,Individual Bank,Nationalised Banks,BANK OF BARODA,2936,209,152,438,156,134,138,325,10,1,476,807,90
+2014-15,Individual Bank,Nationalised Banks,BANK OF INDIA,2706,164,140,351,123,118,222,448,4,5,346,693,92
+2014-15,Individual Bank,Nationalised Banks,BANK OF MAHARASHTRA,557,23,16,56,37,40,28,110,0,0,55,181,11
+2014-15,Individual Bank,Nationalised Banks,CANARA BANK,2887,170,118,530,230,145,139,349,1,1,478,612,114
+2014-15,Individual Bank,Nationalised Banks,CENTRAL BANK OF INDIA,2017,112,73,273,172,77,219,320,9,3,256,406,97
+2014-15,Individual Bank,Nationalised Banks,CORPORATION BANK,745,49,24,194,67,37,5,74,1,0,169,109,16
+2014-15,Individual Bank,Nationalised Banks,DENA BANK,686,22,13,81,34,64,87,85,0,0,66,209,25
+2014-15,Individual Bank,Nationalised Banks,INDIAN BANK,1207,87,37,159,249,52,82,132,1,0,146,240,22
+2014-15,Individual Bank,Nationalised Banks,INDIAN OVERSEAS BANK,1466,89,76,240,238,93,58,137,7,2,237,260,29
+2014-15,Individual Bank,Nationalised Banks,ORIENTAL BANK OF COMMERCE,806,57,40,204,31,24,18,65,2,1,179,156,29
+2014-15,Individual Bank,Nationalised Banks,PUNJAB AND SIND BANK,370,28,19,44,16,17,22,19,1,0,114,82,8
+2014-15,Individual Bank,Nationalised Banks,PUNJAB NATIONAL BANK,4229,191,154,1168,143,155,470,314,4,1,841,626,162
+2014-15,Individual Bank,Nationalised Banks,SYNDICATE BANK,1127,73,42,154,105,75,88,100,2,1,251,212,24
+2014-15,Individual Bank,Nationalised Banks,UCO BANK,1208,72,61,122,60,86,84,173,2,1,179,316,52
+2014-15,Individual Bank,Nationalised Banks,UNION BANK OF INDIA,2056,118,64,385,130,112,126,205,4,2,297,537,76
+2014-15,Individual Bank,Nationalised Banks,UNITED BANK OF INDIA,929,37,52,122,58,91,66,191,3,1,142,145,21
+2014-15,Individual Bank,Nationalised Banks,VIJAYA BANK,395,20,13,57,31,22,16,58,1,0,58,106,13
+2014-15,Category Summary,Nationalised Banks,TOTAL(OTHER THAN SBI & ASSOCIATES),28075,1615,1152,4869,1985,1443,1996,3312,60,20,4622,6004,997
+2014-15,Individual Bank,Other Public Sector Banks,Bhartiya Mahila Bank,2,0,0,0,1,0,0,1,0,0,0,0,0
+2014-15,Individual Bank,Other Public Sector Banks,IDBI BANK LIMITED,816,52,32,192,34,23,2,104,2,3,149,203,20
+2014-15,Category Summary,Other Public Sector Banks,TOTAL(OTHER PSBs),818,52,32,192,35,23,2,105,2,3,149,203,20
+2014-15,Individual Bank,Old Private Sector Banks,CATHOLIC SYRIAN BANK LTD,75,20,1,0,11,18,0,1,3,0,17,3,1
+2014-15,Individual Bank,Old Private Sector Banks,CITY UNION BANK LIMITED,119,8,9,12,27,15,0,9,0,0,17,20,2
+2014-15,Individual Bank,Old Private Sector Banks,FEDERAL BANK LTD,323,26,7,50,42,31,0,26,0,0,50,84,7
+2014-15,Individual Bank,Old Private Sector Banks,ING VYSYA BANK LTD,354,38,12,29,27,56,0,46,0,0,95,49,2
+2014-15,Individual Bank,Old Private Sector Banks,JAMMU AND KASHMIR BANK LTD,147,5,3,28,6,1,1,6,0,0,84,11,2
+2014-15,Individual Bank,Old Private Sector Banks,KARNATAKA BANK LTD,153,18,6,23,11,10,0,21,0,0,40,24,0
+2014-15,Individual Bank,Old Private Sector Banks,KARUR VYSYA BANK LTD,192,18,6,33,16,26,0,20,0,0,35,34,4
+2014-15,Individual Bank,Old Private Sector Banks,LAKSHMI VILAS BANK LTD,99,11,0,8,33,7,0,9,1,0,17,12,1
+2014-15,Individual Bank,Old Private Sector Banks,NAINITAL BANK LTD,14,0,0,2,2,1,0,1,1,0,4,1,2
+2014-15,Individual Bank,Old Private Sector Banks,RATNAKAR BANK LTD,123,9,3,58,6,4,0,8,2,0,19,14,0
+2014-15,Individual Bank,Old Private Sector Banks,SOUTH INDIAN BANK LTD,161,15,13,25,19,7,0,7,0,1,23,46,5
+2014-15,Individual Bank,Old Private Sector Banks,TAMILNAD MERCANTILE BANK LTD,130,10,1,9,21,9,0,8,0,0,30,40,2
+2014-15,Individual Bank,Old Private Sector Banks,THE DHANALAKSHMI BANK LTD,88,6,3,8,9,7,2,2,0,0,16,31,4
+2014-15,Category Summary,Old Private Sector Banks,TOTAL (OLD Pvt SECTOR BANKS),1978,184,64,285,230,192,3,164,7,1,447,369,32
+2014-15,Individual Bank,New Private Sector Banks,AXIS BANK LIMITED,3706,201,86,984,152,566,4,335,12,0,597,720,49
+2014-15,Individual Bank,New Private Sector Banks,DEVELOPMENT CREDIT BANK LTD.,128,6,3,9,9,6,0,12,0,0,38,41,4
+2014-15,Individual Bank,New Private Sector Banks,HDFC BANK LTD.,5568,274,101,1600,222,632,7,391,73,2,1012,1178,76
+2014-15,Individual Bank,New Private Sector Banks,ICICI BANK LIMITED,6115,332,168,1916,212,512,7,487,49,2,1147,1185,98
+2014-15,Individual Bank,New Private Sector Banks,INDUSIND BANK LTD,776,66,20,140,39,95,0,90,4,0,144,166,12
+2014-15,Individual Bank,New Private Sector Banks,KOTAK MAHINDRA BANK LTD.,1172,68,18,273,49,158,0,86,22,0,270,223,5
+2014-15,Individual Bank,New Private Sector Banks,YES BANK LTD.,326,20,13,61,1,32,0,39,0,1,77,76,6
+2014-15,Category Summary,New Private Sector Banks,TOTAL (NEW Pvt SECTOR BANKS),17791,967,409,4983,684,2001,18,1440,160,5,3285,3589,250
+2014-15,Individual Bank,Foreign Banks in India,AB Bank Ltd.,4,0,0,1,0,0,0,0,0,0,0,3,0
+2014-15,Individual Bank,Foreign Banks in India,Abu Dhabi Commercial Bank Ltd.,4,1,0,0,0,0,0,1,0,0,0,2,0
+2014-15,Individual Bank,Foreign Banks in India,American Express Banking Corp.,98,0,1,71,0,2,0,3,0,0,10,10,1
+2014-15,Individual Bank,Foreign Banks in India,Antwerp Diamond Bank NV,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Australia and New Zealand Banking Group Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,BNP Paribas,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Bank International Indonesia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Bank of America National Association,3,1,1,0,0,0,0,0,0,0,1,0,0
+2014-15,Individual Bank,Foreign Banks in India,Bank of Bahrain & Kuwait B.S.C.,1,0,0,0,0,0,0,0,0,0,0,1,0
+2014-15,Individual Bank,Foreign Banks in India,Bank of Ceylon,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Bank of Nova Scotia,1,0,0,0,0,1,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Barclays Bank PLC,88,1,0,48,3,4,0,4,6,0,7,15,0
+2014-15,Individual Bank,Foreign Banks in India,Chinatrust Commercial Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Citibank N.A.,772,31,27,374,25,55,0,50,2,0,95,106,7
+2014-15,Individual Bank,Foreign Banks in India,Commonwealth Bank of Australia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Credit Agricole Corporate and Investment,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Credit Suisse AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,DBS Bank Ltd.,10,1,0,2,1,3,0,1,0,0,1,1,0
+2014-15,Individual Bank,Foreign Banks in India,Deutsche Bank (Asia),60,4,1,8,4,8,0,5,1,0,19,10,0
+2014-15,Individual Bank,Foreign Banks in India,First Rand Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,HSBC Ltd.,281,17,2,92,7,19,2,23,0,0,45,74,0
+2014-15,Individual Bank,Foreign Banks in India,Industrial and Commercial Bank of China,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,JPMorgan Chase Bank National Association,1,0,0,0,0,1,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,JSC VTB Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Krung Thai Bank Public Co. Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Mashreqbank PSC,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Mizuho Corporate Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,National Australia Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Rabobank International,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Sber Bank,4,0,0,0,0,0,0,0,0,0,4,0,0
+2014-15,Individual Bank,Foreign Banks in India,Shinhan Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Societe Generale,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Sonali Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Standard Chartered Bank,1892,50,26,933,52,157,2,116,23,0,245,274,14
+2014-15,Individual Bank,Foreign Banks in India,State Bank of Mauritius Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Sumitomo Mitsui Banking Corporation,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,The Bank of Tokyo-Mitsubishi UFJ Ltd.,1,0,0,0,0,0,0,1,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,The Royal Bank of Scotland N V,185,4,2,74,11,11,0,13,5,0,35,28,2
+2014-15,Individual Bank,Foreign Banks in India,UBS AG,1,0,0,0,0,0,0,0,0,0,1,0,0
+2014-15,Individual Bank,Foreign Banks in India,United Overseas Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,WestPac Banking Corporation,0,0,0,0,0,0,0,0,0,0,0,0,0
+2014-15,Individual Bank,Foreign Banks in India,Woori Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Scheduled Commercial Banks,Scheduled Commercial Banks,SCHEDULED COMMERCIAL BANKS,95376,4751,2423,21518,5061,5553,6297,10558,344,58,14790,22309,1714
+2015-16,Public Sector Banks,Public Sector Banks,PUBLIC SECTOR BANKS,65032,3222,1756,12758,3540,2955,6273,7683,75,46,9037,16275,1412
+2015-16,Public Sector Banks,State Bank Group,STATE BANK OF INDIA,25611,1172,628,5839,1142,1212,3178,2924,42,12,2997,5971,494
+2015-16,Public Sector Banks,State Bank Group,STATE BANK OF BIKANER AND JAIPUR,1267,85,21,194,42,81,211,322,0,0,243,63,5
+2015-16,Public Sector Banks,State Bank Group,STATE BANK OF HYDERABAD,777,31,38,169,39,26,50,72,0,2,139,167,44
+2015-16,Public Sector Banks,State Bank Group,STATE BANK OF MYSORE,351,19,15,46,28,18,26,55,1,2,72,61,8
+2015-16,Public Sector Banks,State Bank Group,STATE BANK OF PATIALA,760,41,14,150,26,15,92,23,1,2,142,248,6
+2015-16,Public Sector Banks,State Bank Group,STATE BANK OF TRAVANCORE,819,23,41,143,57,52,62,38,1,1,28,365,8
+2015-16,Public Sector Banks,State Bank Group,TOTAL (STATE BANK GROUP),29585,1371,757,6541,1334,1404,3619,3434,45,19,3621,6875,565
+2015-16,Public Sector Banks,Nationalised Banks,ALLAHABAD BANK,1218,49,34,120,65,57,115,165,2,0,144,431,36
+2015-16,Public Sector Banks,Nationalised Banks,ANDHRA BANK,1051,59,26,254,65,34,55,126,0,0,169,161,102
+2015-16,Public Sector Banks,Nationalised Banks,BANK OF BARODA,3916,271,121,719,167,165,180,435,3,4,586,1185,80
+2015-16,Public Sector Banks,Nationalised Banks,BANK OF INDIA,3210,162,104,594,158,113,338,421,3,5,429,759,124
+2015-16,Public Sector Banks,Nationalised Banks,BANK OF MAHARASHTRA,652,15,9,85,21,24,31,192,0,0,72,195,8
+2015-16,Public Sector Banks,Nationalised Banks,CANARA BANK,3838,195,124,588,258,158,310,417,0,1,669,1063,55
+2015-16,Public Sector Banks,Nationalised Banks,CENTRAL BANK OF INDIA,2295,108,50,342,151,88,216,315,5,1,321,632,66
+2015-16,Public Sector Banks,Nationalised Banks,CORPORATION BANK,804,38,12,211,58,50,5,87,1,1,154,184,3
+2015-16,Public Sector Banks,Nationalised Banks,DENA BANK,784,37,10,74,38,54,70,91,0,0,101,289,20
+2015-16,Public Sector Banks,Nationalised Banks,INDIAN BANK,1369,153,42,200,304,26,82,120,1,2,135,290,14
+2015-16,Public Sector Banks,Nationalised Banks,INDIAN OVERSEAS BANK,2376,133,104,435,238,100,91,356,1,4,292,593,29
+2015-16,Public Sector Banks,Nationalised Banks,ORIENTAL BANK OF COMMERCE,1080,49,34,292,49,25,31,89,0,2,237,261,11
+2015-16,Public Sector Banks,Nationalised Banks,PUNJAB AND SIND BANK,554,24,11,64,24,9,33,35,0,0,125,206,23
+2015-16,Public Sector Banks,Nationalised Banks,PUNJAB NATIONAL BANK,4735,170,97,1138,187,129,576,417,3,3,832,1070,113
+2015-16,Public Sector Banks,Nationalised Banks,SYNDICATE BANK,1225,74,29,129,93,44,142,112,1,0,243,332,26
+2015-16,Public Sector Banks,Nationalised Banks,UCO BANK,1406,74,62,148,80,76,148,230,5,0,188,367,28
+2015-16,Public Sector Banks,Nationalised Banks,UNION BANK OF INDIA,2249,97,48,363,121,101,139,273,1,1,308,740,57
+2015-16,Public Sector Banks,Nationalised Banks,UNITED BANK OF INDIA,733,38,29,104,39,78,69,142,2,1,64,139,28
+2015-16,Public Sector Banks,Nationalised Banks,VIJAYA BANK,489,22,15,58,42,27,23,96,0,0,88,113,5
+2015-16,Public Sector Banks,Nationalised Banks,TOTAL (NATIONALISED BANKS),33984,1768,961,5918,2158,1358,2654,4119,28,25,5157,9010,828
+2015-16,Public Sector Banks,Other Public Sector Banks,BHARTIYA MAHILA BANK,10,0,0,1,5,2,0,1,0,0,1,0,0
+2015-16,Public Sector Banks,Other Public Sector Banks,IDBI BANK LIMITED,1453,83,38,298,43,191,0,129,2,2,258,390,19
+2015-16,Public Sector Banks,Other Public Sector Banks,TOTAL (OTHER PUBLIC SECTOR BANKS),1463,83,38,299,48,193,0,130,2,2,259,390,19
+2015-16,Private Sector Banks,Old Private Sector Banks,CATHOLIC SYRIAN BANK LTD,80,10,3,4,9,12,0,3,0,0,11,28,0
+2015-16,Private Sector Banks,Old Private Sector Banks,CITY UNION BANK LIMITED,124,17,2,13,13,13,0,16,0,0,15,33,2
+2015-16,Private Sector Banks,Old Private Sector Banks,FEDERAL BANK LTD,387,13,12,77,29,29,0,31,0,0,45,147,4
+2015-16,Private Sector Banks,Old Private Sector Banks,JAMMU & KASHMIR BANK LTD,168,14,2,35,10,3,1,2,0,0,85,14,2
+2015-16,Private Sector Banks,Old Private Sector Banks,KARNATAKA BANK LTD,140,12,6,17,13,3,0,18,0,1,45,21,4
+2015-16,Private Sector Banks,Old Private Sector Banks,KARUR VYSYA BANK LTD,242,14,12,43,16,21,0,22,0,0,30,73,11
+2015-16,Private Sector Banks,Old Private Sector Banks,LAKSHMI VILAS BANK LTD,166,29,1,16,21,9,1,11,0,0,29,49,0
+2015-16,Private Sector Banks,Old Private Sector Banks,NAINITAL BANK LTD,45,3,0,4,1,1,0,2,0,0,19,13,2
+2015-16,Private Sector Banks,Old Private Sector Banks,RATNAKAR BANK LTD,224,16,1,117,7,7,0,5,1,0,57,13,0
+2015-16,Private Sector Banks,Old Private Sector Banks,SOUTH INDIAN BANK LTD,195,19,12,33,19,15,0,11,0,0,34,51,1
+2015-16,Private Sector Banks,Old Private Sector Banks,TAMILNAD MERCANTILE BANK LTD,122,14,9,9,17,10,0,9,0,0,16,37,1
+2015-16,Private Sector Banks,Old Private Sector Banks,THE DHANALAKSHMI BANK LTD,71,11,3,3,5,11,0,0,0,0,11,26,1
+2015-16,Private Sector Banks,Old Private Sector Banks,TOTAL (OLD PRIVATE SECTOR BANKS),1964,172,63,371,160,134,2,130,1,1,397,505,28
+2015-16,Private Sector Banks,New Private Sector Banks,AXIS BANK LIMITED,4966,227,160,1453,233,497,6,523,24,2,878,903,60
+2015-16,Private Sector Banks,New Private Sector Banks,BANDHAN BANK,26,1,1,7,0,1,0,8,0,1,2,4,1
+2015-16,Private Sector Banks,New Private Sector Banks,DEVELOPMENT CREDIT BANK LTD.,263,12,7,27,40,19,0,22,0,0,76,57,3
+2015-16,Private Sector Banks,New Private Sector Banks,HDFC BANK LTD.,7709,322,115,2414,341,715,4,743,107,1,1371,1487,89
+2015-16,Private Sector Banks,New Private Sector Banks,ICICI BANK LIMITED,7897,438,186,2144,390,620,4,784,54,5,1633,1567,72
+2015-16,Private Sector Banks,New Private Sector Banks,IDFC BANK,2,0,0,0,0,0,0,0,0,0,2,0,0
+2015-16,Private Sector Banks,New Private Sector Banks,INDUSIND BANK LTD,1214,65,27,258,72,127,0,136,12,0,212,292,13
+2015-16,Private Sector Banks,New Private Sector Banks,KOTAK MAHINDRA BANK LTD.,2394,125,47,476,145,264,0,201,35,2,479,606,14
+2015-16,Private Sector Banks,New Private Sector Banks,YES BANK LTD.,496,45,19,146,5,29,0,32,0,0,124,95,1
+2015-16,Private Sector Banks,New Private Sector Banks,TOTAL (NEW PRIVATE SECTOR BANKS),24967,1235,562,6925,1226,2272,14,2449,232,11,4777,5011,253
+2015-16,Foreign Banks,Foreign Banks,AB Bank Ltd.,1,0,0,0,0,0,0,0,0,0,0,1,0
+2015-16,Foreign Banks,Foreign Banks,Abu Dhabi Commercial Bank,2,0,0,0,0,0,0,2,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,American Express Banking Corp.,156,4,2,99,1,4,2,7,0,0,20,17,0
+2015-16,Foreign Banks,Foreign Banks,Antwerp Diamond Bank NV,2,0,0,1,0,0,0,0,0,0,0,1,0
+2015-16,Foreign Banks,Foreign Banks,Australia and New Zealand Banking Group Ltd.,2,0,0,0,0,1,0,1,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,BNP Paribas,3,1,0,0,0,1,0,0,0,0,0,1,0
+2015-16,Foreign Banks,Foreign Banks,Bank International Indonesia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Bank of America National Asson.,4,0,0,0,0,0,0,0,0,0,3,1,0
+2015-16,Foreign Banks,Foreign Banks,Bank of Bahrain & Kuwait B.S.C.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Bank of Ceylon,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Bankof NovaScotia,2,1,0,0,0,0,0,1,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Barclays Bank PLC,95,0,0,41,9,2,0,8,3,0,13,18,1
+2015-16,Foreign Banks,Foreign Banks,Calyon Bank,2,0,0,1,0,0,0,0,0,0,1,0,0
+2015-16,Foreign Banks,Foreign Banks,ChinatrustCom.Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Citibank N.A.,890,38,16,412,35,43,0,72,0,0,154,117,3
+2015-16,Foreign Banks,Foreign Banks,Commomwealth Bank of Australia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Credit Agricole Corpn.& Investmnt,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Credit Suisse AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,DBS Bank Ltd.,13,1,0,0,0,4,0,3,0,0,2,3,0
+2015-16,Foreign Banks,Foreign Banks,Deutsche Bank,90,5,2,7,8,12,0,15,0,0,28,13,0
+2015-16,Foreign Banks,Foreign Banks,First Rand Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,HSBC Ltd.,403,24,9,131,22,12,0,37,3,0,69,91,5
+2015-16,Foreign Banks,Foreign Banks,Industrial and Commercial Bank of China,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,JPMorgan Chase Bank National Association,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,JSC VTB Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Krung Thai Bank Public Co. Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Mashreqbank PSC,2,0,0,0,0,1,0,0,1,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Mizuho Corporate Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,National Australia Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Rabobank International,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Sber Bank,1,0,1,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Shinhan Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Societe Generale,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Sonali Bank,2,0,0,1,0,0,0,0,0,0,1,0,0
+2015-16,Foreign Banks,Foreign Banks,Standard Chartered Bank,1558,42,11,702,57,103,5,135,28,0,246,219,10
+2015-16,Foreign Banks,Foreign Banks,State Bank of Mauritius Ltd.,2,0,0,0,0,0,0,1,0,0,0,1,0
+2015-16,Foreign Banks,Foreign Banks,Sumitomo Mitsui Banking Corpn.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,The Bank of Tokyo-Mitsubishi UFJ Ltd.,2,0,0,0,0,0,0,0,0,0,2,0,0
+2015-16,Foreign Banks,Foreign Banks,The Royal Bank of Scotland N V,181,6,1,69,3,9,1,14,1,0,40,35,2
+2015-16,Foreign Banks,Foreign Banks,UBS AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,United Overseas Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,WestPac Banking Corporation,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,Woori Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2015-16,Foreign Banks,Foreign Banks,TOTAL (FOREIGN BANKS),3413,122,42,1464,135,192,8,296,36,0,579,518,21
+2015-16,Co-operative & Rural Banks,Primary Urban Co-operative Banks,Primary Urban Co-operative Banks,474,86,3,39,47,18,0,13,2,0,181,82,3
+2015-16,Co-operative & Rural Banks,Regional Rural Banks,RRBs,1819,84,32,108,165,61,7,336,2,2,266,656,100
+2016-17,PUBLIC SECTOR BANKS,SBI & ASSOCIATES,STATE BANK OF INDIA,30591,1688,791,6851,1313,1648,3098,3176,36,69,4023,7297,601
+2016-17,PUBLIC SECTOR BANKS,SBI & ASSOCIATES,STATE BANK OF BIKANER AND JAIPUR,2031,138,91,262,99,75,514,176,2,8,454,154,58
+2016-17,PUBLIC SECTOR BANKS,SBI & ASSOCIATES,STATE BANK OF HYDERABAD,862,50,29,205,26,17,49,69,0,3,103,271,40
+2016-17,PUBLIC SECTOR BANKS,SBI & ASSOCIATES,STATE BANK OF MYSORE,450,105,20,56,17,12,14,112,1,2,42,63,6
+2016-17,PUBLIC SECTOR BANKS,SBI & ASSOCIATES,STATE BANK OF PATIALA,1167,40,16,161,28,28,161,59,2,1,211,452,8
+2016-17,PUBLIC SECTOR BANKS,SBI & ASSOCIATES,STATE BANK OF TRAVANCORE,849,18,29,143,17,36,80,41,0,1,61,423,0
+2016-17,PUBLIC SECTOR BANKS,SBI & ASSOCIATES,TOTAL( SBI & ASSOCIATES ),35950,2039,976,7678,1500,1816,3916,3633,41,84,4894,8660,713
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,ALLAHABAD BANK,1414,42,48,195,62,61,136,153,2,3,202,474,36
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,ANDHRA BANK,1307,70,37,285,42,44,32,127,2,2,164,340,162
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,BANK OF BARODA,5042,391,204,792,187,252,435,477,6,24,873,1117,284
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,BANK OF INDIA,4187,149,100,609,144,143,801,435,1,14,616,1072,103
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,BANK OF MAHARASHTRA,845,31,19,93,24,49,38,162,0,0,89,320,20
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,CANARA BANK,5250,433,148,658,256,167,673,582,7,15,887,1322,102
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,CENTRAL BANK OF INDIA,2714,91,62,406,104,102,370,308,3,3,443,757,65
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,CORPORATION BANK,1255,132,33,333,73,47,7,139,0,4,243,226,18
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,DENA BANK,1141,107,50,170,65,49,124,79,0,5,165,302,25
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,INDIAN BANK,1673,200,55,264,215,38,119,106,4,5,206,430,31
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,INDIAN OVERSEAS BANK,2631,175,134,490,162,149,116,292,6,6,332,718,51
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,ORIENTAL BANK OF COMMERCE,1524,82,34,331,56,101,40,110,0,6,373,369,22
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,PUNJAB AND SIND BANK,691,26,13,63,38,11,49,50,3,0,174,250,14
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,PUNJAB NATIONAL BANK,6228,242,164,1170,259,221,890,436,2,19,1344,1187,294
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,SYNDICATE BANK,1417,124,32,157,94,44,161,136,1,1,344,283,40
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,UCO BANK,1746,91,63,221,69,111,215,222,4,7,246,448,49
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,UNION BANK OF INDIA,2556,207,76,438,120,97,136,299,2,15,429,676,61
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,UNITED BANK OF INDIA,958,34,42,177,30,90,92,179,1,2,98,193,20
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,VIJAYA BANK,690,81,21,106,39,31,11,101,0,3,122,151,24
+2016-17,PUBLIC SECTOR BANKS,OTHER NATIONALISED BANKS,TOTAL(OTHER THAN SBI & ASSOCIATES),43269,2708,1335,6958,2039,1807,4445,4393,44,134,7350,10635,1421
+2016-17,PUBLIC SECTOR BANKS,OTHER PSBs,BHARTIYA MAHILA BANK,16,2,0,3,1,0,0,1,0,0,3,3,3
+2016-17,PUBLIC SECTOR BANKS,OTHER PSBs,IDBI BANK LIMITED,2079,140,59,465,70,176,6,205,1,6,381,539,31
+2016-17,PUBLIC SECTOR BANKS,OTHER PSBs,TOTAL(OTHER PSBs),2095,142,59,468,71,176,6,206,1,6,384,542,34
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,CATHOLIC SYRIAN BANK LTD,66,7,1,1,8,5,0,5,0,0,13,22,4
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,CITY UNION BANK LIMITED,136,6,5,14,6,9,1,6,0,0,13,74,2
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,FEDERAL BANK LTD,503,28,15,111,25,48,0,36,2,1,60,175,2
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,JAMMU AND KASHMIR BANK LTD,140,6,2,31,4,2,0,3,0,0,72,20,0
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,KARNATAKA BANK LTD,221,51,5,41,2,10,0,37,0,0,39,34,2
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,KARUR VYSYA BANK LTD,298,18,6,40,4,19,0,27,1,0,40,140,3
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,LAKSHMI VILAS BANK LTD,120,18,1,11,6,2,1,5,0,0,12,64,0
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,NAINITAL BANK LTD,25,2,0,5,2,1,0,1,0,0,12,2,0
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,RBL BANK,417,16,3,193,11,14,0,36,1,0,55,85,3
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,SOUTH INDIAN BANK LTD,206,22,8,17,10,9,0,13,1,0,34,90,2
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,TAMILNAD MERCANTILE BANK LTD,144,42,9,16,26,3,1,9,0,0,5,28,5
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,THE DHANALAKSHMI BANK LTD,64,7,2,6,3,1,0,2,0,0,4,38,1
+2016-17,PRIVATE SECTOR BANK,OLD PRIVATE SECTOR BANKS,TOTAL (OLD PVT SECTOR BANKS),2340,223,57,486,107,123,3,180,5,1,359,772,24
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,AXIS BANK LIMITED,6745,364,157,1431,259,505,9,677,27,4,1349,1887,76
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,BANDHAN BANK,102,5,5,17,2,3,0,14,0,0,18,32,6
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,DCB BANK LTD,317,11,8,59,38,13,0,27,0,0,52,106,3
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,HDFC BANK LTD.,9884,447,169,2609,385,1042,3,1168,97,16,1657,2178,113
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,ICICI BANK LIMITED,9541,486,217,2192,402,775,16,841,38,37,1908,2490,139
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,IDFC BANK,29,5,0,1,0,1,0,10,0,0,1,11,0
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,INDUSIND BANK LTD,1437,74,26,352,50,121,1,136,9,3,281,358,26
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,KOTAK MAHINDRA BANK LTD.,3715,205,81,589,165,428,1,332,37,3,843,1004,27
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,YES BANK LTD.,970,70,28,201,18,78,0,106,0,3,227,228,11
+2016-17,PRIVATE SECTOR BANK,NEW PRIVATE SECTOR BANKS,TOTAL (NEW PVT SECTOR BANKS),32740,1667,691,7451,1319,2966,30,3311,208,66,6336,8294,401
+2016-17,FOREIGN BANKS,FOREIGN BANKS,AB Bank Ltd.,6,0,0,2,1,0,0,0,0,0,3,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Abu Dhabi Commercial Bank Ltd.,7,1,0,1,0,0,0,1,0,0,0,4,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,American Express Banking Corp.,187,2,1,111,1,7,0,13,1,0,24,25,2
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Antwerp Diamond Bank NV,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Australia and New Zealand Banking Group Ltd.,2,0,0,0,0,0,0,0,0,0,0,2,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Bank International Indonesia,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Bank of America National Association,12,1,2,3,1,0,0,0,0,0,4,1,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Bank of Bahrain & Kuwait B.S.C.,2,0,0,0,0,1,0,0,0,0,1,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Bank of Ceylon,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Bank of Nova Scotia,2,0,0,0,0,0,0,0,0,0,2,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Barclays Bank PLC,55,2,1,28,2,1,0,2,2,0,2,15,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,BNP Paribas,1,0,0,0,0,1,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Calyon Bank,1,0,0,0,0,0,0,1,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Chinatrust Commercial Bank,1,0,0,0,0,0,0,0,0,0,0,1,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Citibank N.A.,1241,58,24,504,37,59,0,107,2,0,207,235,8
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Commonwealth Bank of Australia,1,1,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Credit Agricole Corporate and Investment,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Credit Suisse AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,DBS Bank Ltd.,28,3,3,1,0,0,0,2,0,0,9,8,2
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Deutsche Bank (Asia),104,3,4,8,8,7,0,13,0,0,28,30,3
+2016-17,FOREIGN BANKS,FOREIGN BANKS,First Rand Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,HSBC Ltd.,415,34,4,128,23,12,0,44,0,0,75,95,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Industrial and Commercial Bank of China,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,JPMorgan Chase Bank National Association,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,JSC VTB Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Krung Thai Bank Public Co. Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Mashreqbank PSC,5,0,0,4,0,0,0,0,1,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Mizuho Corporate Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,National Australia Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Rabobank International,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Sber Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Shinhan Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Societe Generale,1,0,1,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Sonali Bank,1,0,0,0,0,0,0,0,0,0,1,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Standard Chartered Bank,1086,40,22,400,69,53,0,104,11,0,187,190,10
+2016-17,FOREIGN BANKS,FOREIGN BANKS,State Bank of Mauritius Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Sumitomo Mitsui Banking Corporation,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,The Bank of Tokyo-Mitsubishi UFJ Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,The Royal Bank of Scotland N V,126,7,4,47,3,3,0,7,2,0,37,15,1
+2016-17,FOREIGN BANKS,FOREIGN BANKS,UBS AG,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,United Overseas Bank Ltd.,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,WestPac Banking Corporation,0,0,0,0,0,0,0,0,0,0,0,0,0
+2016-17,FOREIGN BANKS,FOREIGN BANKS,Woori Bank,0,0,0,0,0,0,0,0,0,0,0,0,0
